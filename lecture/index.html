@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1216">
+<title>阅读 — Lecture</title>
+<link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body>
+
+<!-- Écran 1 : la liste des textes -->
+<main id="liste" class="page">
+  <header class="entete">
+    <h1>阅读</h1>
+    <p class="sous-titre">Lire, mot par mot</p>
+  </header>
+  <nav id="textes" class="textes"></nav>
+  <p class="aide">Un appui sur un mot l'explique.</p>
+</main>
+
+<!-- Écran 2 : le lecteur -->
+<main id="lecteur" class="page" hidden>
+  <header class="entete lecteur-entete">
+    <button id="retour" class="rond" type="button" aria-label="Retour au sommaire">←</button>
+    <div class="titre">
+      <h2 id="titre-zh"></h2>
+      <p id="titre-fr"></p>
+    </div>
+    <span id="badge-niveau" class="badge"></span>
+  </header>
+
+  <div class="barre-outils">
+    <button id="bascule-pinyin" class="outil" type="button" aria-pressed="true">拼音</button>
+    <button id="bascule-fr" class="outil" type="button" aria-pressed="false">FR</button>
+  </div>
+
+  <article id="texte" class="texte"></article>
+  <div id="progression" class="progression"></div>
+</main>
+
+<!-- La bulle d'un mot -->
+<div id="bulle" class="bulle" hidden>
+  <p id="bulle-zh" class="bulle-zh"></p>
+  <p id="bulle-pinyin" class="bulle-pinyin"></p>
+  <p id="bulle-fr" class="bulle-fr"></p>
+  <p id="bulle-niveau" class="bulle-niveau"></p>
+</div>
+
+<script src="assets/app.js?v=2"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('service-worker.js');
+    });
+  }
+</script>
+</body>
+</html>

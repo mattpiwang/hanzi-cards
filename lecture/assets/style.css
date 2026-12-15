@@ -1,0 +1,168 @@
+/* 阅读 — la feuille de style.
+   Même famille que Cartes (nuit et or), mais autonome : rien n'est partagé. */
+:root {
+  --nuit: #0d1216;
+  --panel: #111a20;
+  --panel-2: #16212a;
+  --line: #24313a;
+  --txt: #e8e3d8;
+  --dim: #8a9aa6;
+  --accent: #d8b26a;
+  --cjk: "KaiTi", "Kaiti SC", "STKaiti", "Noto Serif CJK SC", "Songti SC", serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--nuit);
+  color: var(--txt);
+  font: 16px/1.6 system-ui, "Segoe UI", sans-serif;
+}
+body { padding-bottom: env(safe-area-inset-bottom, 0px); }
+
+.page { max-width: 640px; margin: 0 auto; padding: 1.2rem 1rem 3rem; }
+
+/* ------------------------------- écran liste ------------------------------ */
+.entete { margin-bottom: 1rem; }
+.entete h1 {
+  margin: 0;
+  font-family: var(--cjk);
+  font-size: 2.1rem;
+  font-weight: 400;
+  color: var(--accent);
+  letter-spacing: .08em;
+}
+.sous-titre { margin: .1rem 0 0; color: var(--dim); font-size: .84rem; }
+
+.textes { display: flex; flex-direction: column; gap: .6rem; }
+.carte-texte {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .1rem .8rem;
+  padding: .85rem .9rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+  cursor: pointer;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+}
+.carte-texte:hover { border-color: var(--accent); }
+.carte-texte h3 { margin: 0; font-family: var(--cjk); font-size: 1.35rem; font-weight: 400; }
+.carte-texte .cf { margin: .05rem 0 0; color: var(--dim); font-size: .82rem; }
+.carte-texte .cfr { grid-column: 1 / -1; margin: .25rem 0 0; font-size: .8rem; color: var(--dim); }
+.aide { color: var(--dim); font-size: .78rem; margin-top: 1.4rem; text-align: center; }
+
+.badge {
+  align-self: start;
+  padding: .12rem .5rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: .68rem;
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+/* ------------------------------- le lecteur ------------------------------- */
+.lecteur-entete {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  margin-bottom: .5rem;
+}
+.lecteur-entete .titre { flex: 1 1 auto; min-width: 0; }
+.lecteur-entete h2 {
+  margin: 0;
+  font-family: var(--cjk);
+  font-size: 1.45rem;
+  font-weight: 400;
+}
+.lecteur-entete p { margin: .05rem 0 0; color: var(--dim); font-size: .8rem; }
+
+.rond {
+  flex: 0 0 auto;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--accent);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.barre-outils {
+  display: flex;
+  gap: .4rem;
+  flex-wrap: wrap;
+  margin-bottom: .9rem;
+}
+.outil {
+  padding: .38rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: none;
+  color: var(--dim);
+  font: inherit;
+  font-size: .8rem;
+  cursor: pointer;
+}
+.outil:hover { color: var(--txt); border-color: var(--accent); }
+.outil[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+
+/* les phrases */
+.texte { display: flex; flex-direction: column; gap: 1.05rem; }
+.phrase { margin: 0; }
+.mots { display: block; font-family: var(--cjk); font-size: 1.55rem; line-height: 2.1; }
+
+.mot {
+  display: inline-block;
+  position: relative;
+  padding: 0 .05rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.mot:hover { background: rgba(216, 178, 106, .12); }
+.mot ruby { ruby-position: over; }
+.mot rt {
+  font-family: system-ui, "Segoe UI", sans-serif;
+  font-size: .58rem;
+  font-weight: 400;
+  color: var(--dim);
+  letter-spacing: .01em;
+  padding: 0 .04rem;
+}
+.mot.neuf { border-bottom: 2px dotted var(--accent); }
+.sans-pinyin rt { visibility: hidden; }
+
+.fr {
+  display: block;
+  margin-top: .05rem;
+  color: var(--dim);
+  font-size: .84rem;
+  line-height: 1.45;
+}
+.fr[hidden] { display: none; }
+
+
+/* ------------------------------- la bulle -------------------------------- */
+.bulle {
+  position: fixed;
+  left: 50%;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  width: min(92vw, 420px);
+  padding: .85rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 16px;
+  background: rgba(17, 26, 32, .97);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .6);
+  z-index: 20;
+}
+.bulle[hidden] { display: none; }
+.bulle-zh { margin: 0; font-family: var(--cjk); font-size: 1.5rem; }
+.bulle-pinyin { margin: .05rem 0 0; color: var(--accent); font-size: .86rem; }
+.bulle-fr { margin: .2rem 0 0; }
+.bulle-niveau { margin: .15rem 0 0; color: var(--dim); font-size: .74rem; }
+
+.progression { margin-top: 1.5rem; color: var(--dim); font-size: .76rem; text-align: center; }
