@@ -133,6 +133,8 @@ body { padding-bottom: env(safe-area-inset-bottom, 0px); }
   padding: 0 .04rem;
 }
 .mot.neuf { border-bottom: 2px dotted var(--accent); }
+/* la ponctuation chinoise : même corps, pas de fond au survol */
+.ponct { cursor: default; padding: 0 .06rem; }
 .sans-pinyin rt { visibility: hidden; }
 
 .fr {

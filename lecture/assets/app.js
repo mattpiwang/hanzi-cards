@@ -93,6 +93,14 @@
       span.className = 'mots';
       ph.mots.forEach(function (m) {
         var d = defMots[m] || {};
+        /* la ponctuation reste dans la phrase, mais sans ruby et sans bulle */
+        if (!/[\u3400-\u9fff]/.test(m)) {
+          var ponct = document.createElement('span');
+          ponct.className = 'ponct';
+          ponct.textContent = m;
+          span.appendChild(ponct);
+          return;
+        }
         var mot = document.createElement('span');
         mot.className = 'mot' + (d.hsk && niveauTexte && d.hsk > niveauTexte ? ' neuf' : '');
         if (!d.hsk && niveauTexte) { mot.className += ' neuf'; }

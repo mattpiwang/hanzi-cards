@@ -11,12 +11,14 @@
      "mots": [
       "小",
       "明",
+      "，",
       "你",
       "手里",
       "拿",
       "的",
       "是",
-      "什么"
+      "什么",
+      "？"
      ]
     },
     {
@@ -30,7 +32,8 @@
       "买",
       "的",
       "省钱",
-      "机器人"
+      "机器人",
+      "。"
      ]
     },
     {
@@ -38,7 +41,8 @@
      "fr": "Il t'a coûté combien ?",
      "mots": [
       "多少",
-      "钱"
+      "钱",
+      "？"
      ]
     },
     {
@@ -48,8 +52,10 @@
       "三",
       "百",
       "块",
+      "，",
       "很",
-      "便宜"
+      "便宜",
+      "！"
      ]
     },
     {
@@ -61,7 +67,8 @@
       "帮",
       "你",
       "省钱",
-      "吗"
+      "吗",
+      "？"
      ]
     },
     {
@@ -70,6 +77,7 @@
      "mots": [
       "当然",
       "能",
+      "，",
       "店",
       "里",
       "的",
@@ -77,7 +85,8 @@
       "说",
       "它",
       "非常",
-      "好"
+      "好",
+      "。"
      ]
     },
     {
@@ -91,7 +100,8 @@
       "能",
       "省",
       "多少",
-      "钱"
+      "钱",
+      "？"
      ]
     },
     {
@@ -100,10 +110,12 @@
      "mots": [
       "不知",
       "道",
+      "，",
       "它",
       "昨天",
       "开始",
-      "工作"
+      "工作",
+      "。"
      ]
     },
     {
@@ -114,7 +126,8 @@
       "它",
       "做",
       "了",
-      "什么"
+      "什么",
+      "？"
      ]
     },
     {
@@ -128,7 +141,8 @@
       "百",
       "块",
       "买",
-      "电池"
+      "电池",
+      "。"
      ]
     },
     {
@@ -136,12 +150,14 @@
      "fr": "Quoi ? Il dépense plus que toi !",
      "mots": [
       "什么",
+      "？",
       "它",
       "花钱",
       "比",
       "你",
       "还",
-      "多"
+      "多",
+      "！"
      ]
     },
     {
@@ -149,10 +165,12 @@
      "fr": "Oui, mais lui, il est content.",
      "mots": [
       "是",
+      "，",
       "但是",
       "它",
       "很",
-      "开心"
+      "开心",
+      "。"
      ]
     },
     {
@@ -161,7 +179,8 @@
      "mots": [
       "那",
       "你",
-      "呢"
+      "呢",
+      "？"
      ]
     },
     {
@@ -171,12 +190,14 @@
       "我",
       "不",
       "开心",
+      "，",
       "因为",
       "我",
       "的",
       "钱",
       "没有",
-      "了"
+      "了",
+      "。"
      ]
     }
    ]
@@ -200,7 +221,8 @@
       "很",
       "奇怪",
       "的",
-      "邻居"
+      "邻居",
+      "。"
      ]
     },
     {
@@ -211,12 +233,14 @@
       "晚上",
       "十一",
       "点",
+      "，",
       "他",
       "都",
       "敲",
       "三",
       "下地",
-      "板"
+      "板",
+      "。"
      ]
     },
     {
@@ -227,9 +251,13 @@
       "小声",
       "问",
       "妈妈",
+      "：",
+      "“",
       "楼上",
       "是不是",
-      "有鬼"
+      "有鬼",
+      "？",
+      "”"
      ]
     },
     {
@@ -240,10 +268,14 @@
       "笑",
       "着",
       "说",
+      "：",
+      "“",
       "我们",
       "去",
       "看看",
-      "吧"
+      "吧",
+      "。",
+      "”"
      ]
     },
     {
@@ -255,9 +287,11 @@
       "地",
       "走",
       "上楼",
+      "，",
       "心里",
       "很",
-      "害怕"
+      "害怕",
+      "。"
      ]
     },
     {
@@ -270,10 +304,12 @@
       "敲",
       "了",
       "敲门",
+      "，",
       "门",
       "马上",
       "开",
-      "了"
+      "了",
+      "。"
      ]
     },
     {
@@ -284,10 +320,14 @@
       "高兴",
       "地",
       "说",
+      "：",
+      "“",
       "你",
       "终于",
       "来",
-      "了"
+      "了",
+      "！",
+      "”"
      ]
     },
     {
@@ -298,11 +338,15 @@
       "小心",
       "地",
       "问",
+      "：",
+      "“",
       "您",
       "为什么",
       "每天",
       "敲",
-      "地板"
+      "地板",
+      "？",
+      "”"
      ]
     },
     {
@@ -313,23 +357,30 @@
       "笑",
       "着",
       "说",
+      "：",
+      "“",
       "我",
       "在",
       "跟",
       "您",
       "说",
-      "晚安"
+      "晚安",
+      "。",
+      "”"
      ]
     },
     {
      "zh": "“可是您从来没有回答我。”",
      "fr": "« Mais vous ne m'avez jamais répondu. »",
      "mots": [
+      "“",
       "可是",
       "您",
       "从来没有",
       "回答",
-      "我"
+      "我",
+      "。",
+      "”"
      ]
     },
     {
@@ -341,9 +392,11 @@
       "了",
       "看",
       "他",
+      "，",
       "也",
       "笑",
-      "了"
+      "了",
+      "。"
      ]
     },
     {
@@ -354,13 +407,15 @@
       "晚上",
       "回家",
       "以后",
+      "，",
       "我",
       "也",
       "敲",
       "了",
       "三",
       "下地",
-      "板"
+      "板",
+      "。"
      ]
     },
     {
@@ -368,389 +423,42 @@
      "fr": "Maintenant, quand il frappe trois coups, j'en frappe trois aussi.",
      "mots": [
       "现在",
+      "，",
       "他",
       "敲",
       "三",
       "下",
+      "，",
       "我",
       "就",
       "敲",
       "三",
-      "下"
+      "下",
+      "。"
      ]
     }
    ]
   }
  ],
  "mots": {
-  "敲门": {
-   "pinyin": "qiao1 men2",
-   "fr": "frapper à la porte",
-   "hsk": 0
-  },
-  "马上": {
-   "pinyin": "ma3 shang4",
-   "fr": "tout de suite",
-   "hsk": 3
-  },
-  "花钱": {
-   "pinyin": "hua1 qian2",
-   "fr": "dépenser",
-   "hsk": 0
-  },
-  "敲": {
-   "pinyin": "qiao1",
-   "fr": "frapper",
-   "hsk": 4
-  },
-  "走": {
-   "pinyin": "zou3",
-   "fr": "marcher",
-   "hsk": 2
-  },
-  "的": {
-   "pinyin": "de5",
-   "fr": "de",
-   "hsk": 1
-  },
-  "妈妈": {
-   "pinyin": "ma1 ma5",
-   "fr": "maman",
-   "hsk": 1
-  },
   "开心": {
    "pinyin": "kai1 xin1",
    "fr": "être content",
    "hsk": 3
-  },
-  "您": {
-   "pinyin": "nin2",
-   "fr": "vous (poli)",
-   "hsk": 1
-  },
-  "买": {
-   "pinyin": "mai3",
-   "fr": "acheter",
-   "hsk": 1
-  },
-  "点": {
-   "pinyin": "dian3",
-   "fr": "tapoter",
-   "hsk": 1
-  },
-  "拿": {
-   "pinyin": "na2",
-   "fr": "prendre (variante)",
-   "hsk": 2
-  },
-  "是不是": {
-   "pinyin": "shi4 bu5 shi4",
-   "fr": "est-ce que",
-   "hsk": 0
-  },
-  "位": {
-   "pinyin": "wei4",
-   "fr": "place",
-   "hsk": 2
-  },
-  "好": {
-   "pinyin": "hao3",
-   "fr": "bon",
-   "hsk": 1
-  },
-  "道": {
-   "pinyin": "dao4",
-   "fr": "chemin",
-   "hsk": 4
-  },
-  "一个": {
-   "pinyin": "yi1 ge5",
-   "fr": "un",
-   "hsk": 0
-  },
-  "店": {
-   "pinyin": "dian4",
-   "fr": "auberge",
-   "hsk": 1
-  },
-  "花": {
-   "pinyin": "Hua1",
-   "fr": "nom de famille Hua",
-   "hsk": 2
-  },
-  "都": {
-   "pinyin": "Du1",
-   "fr": "nom de famille Du",
-   "hsk": 1
-  },
-  "钱": {
-   "pinyin": "Qian2",
-   "fr": "nom de famille Qian",
-   "hsk": 1
-  },
-  "多少": {
-   "pinyin": "duo1 shao3",
-   "fr": "combien",
-   "hsk": 1
-  },
-  "因为": {
-   "pinyin": "yin1 wei4",
-   "fr": "parce que",
-   "hsk": 2
-  },
-  "邻居": {
-   "pinyin": "lin2 ju1",
-   "fr": "voisin",
-   "hsk": 3
-  },
-  "它": {
-   "pinyin": "ta1",
-   "fr": "cela",
-   "hsk": 1
-  },
-  "心里": {
-   "pinyin": "xin1 li5",
-   "fr": "dans le cœur",
-   "hsk": 3
-  },
-  "开": {
-   "pinyin": "kai1",
-   "fr": "ouvrir",
-   "hsk": 1
-  },
-  "多": {
-   "pinyin": "duo1",
-   "fr": "beaucoup",
-   "hsk": 1
-  },
-  "门": {
-   "pinyin": "Men2",
-   "fr": "nom de famille Men",
-   "hsk": 2
-  },
-  "笑": {
-   "pinyin": "xiao4",
-   "fr": "rire",
-   "hsk": 2
-  },
-  "帮": {
-   "pinyin": "bang1",
-   "fr": "aider (variante)",
-   "hsk": 2
-  },
-  "那天": {
-   "pinyin": "na4 tian1",
-   "fr": "ce jour-là",
-   "hsk": 0
-  },
-  "新": {
-   "pinyin": "Xin1",
-   "fr": "nouveau",
-   "hsk": 1
-  },
-  "这": {
-   "pinyin": "zhe4",
-   "fr": "ceci",
-   "hsk": 1
-  },
-  "工作": {
-   "pinyin": "gong1 zuo4",
-   "fr": "travailler",
-   "hsk": 1
-  },
-  "电池": {
-   "pinyin": "dian4 chi2",
-   "fr": "pile",
-   "hsk": 5
-  },
-  "明": {
-   "pinyin": "Ming2",
-   "fr": "dynastie Ming",
-   "hsk": 0
-  },
-  "省钱": {
-   "pinyin": "sheng3 qian2",
-   "fr": "économiser",
-   "hsk": 0
-  },
-  "机器人": {
-   "pinyin": "ji1 qi4 ren2",
-   "fr": "robot",
-   "hsk": 5
-  },
-  "当然": {
-   "pinyin": "dang1 ran2",
-   "fr": "bien sûr",
-   "hsk": 3
-  },
-  "什么": {
-   "pinyin": "shen2 me5",
-   "fr": "quoi",
-   "hsk": 1
-  },
-  "跟": {
-   "pinyin": "gen1",
-   "fr": "talon",
-   "hsk": 2
-  },
-  "上楼": {
-   "pinyin": "shang4 lou2",
-   "fr": "monter à l'étage",
-   "hsk": 0
-  },
-  "还": {
-   "pinyin": "Huan2",
-   "fr": "nom de famille Huan",
-   "hsk": 1
-  },
-  "你": {
-   "pinyin": "ni3",
-   "fr": "tu",
-   "hsk": 1
-  },
-  "在": {
-   "pinyin": "zai4",
-   "fr": "être à",
-   "hsk": 1
-  },
-  "省": {
-   "pinyin": "sheng3",
-   "fr": "économiser",
-   "hsk": 4
-  },
-  "昨天": {
-   "pinyin": "zuo2 tian1",
-   "fr": "hier",
-   "hsk": 1
-  },
-  "回答": {
-   "pinyin": "hui2 da2",
-   "fr": "répondre",
-   "hsk": 3
-  },
-  "比": {
-   "pinyin": "Bi3",
-   "fr": "Belgique",
-   "hsk": 2
-  },
-  "板": {
-   "pinyin": "ban3",
-   "fr": "planche",
-   "hsk": 0
-  },
-  "害怕": {
-   "pinyin": "hai4 pa4",
-   "fr": "avoir peur",
-   "hsk": 3
-  },
-  "一": {
-   "pinyin": "yi1",
-   "fr": "un",
-   "hsk": 1
-  },
-  "不": {
-   "pinyin": "bu4",
-   "fr": "ne pas",
-   "hsk": 1
-  },
-  "来": {
-   "pinyin": "lai2",
-   "fr": "venir",
-   "hsk": 1
-  },
-  "手里": {
-   "pinyin": "shou3 li3",
-   "fr": "dans la main",
-   "hsk": 0
-  },
-  "说": {
-   "pinyin": "shui4",
-   "fr": "persuader",
-   "hsk": 1
-  },
-  "他": {
-   "pinyin": "ta1",
-   "fr": "il",
-   "hsk": 1
-  },
-  "轻轻": {
-   "pinyin": "qing1 qing1",
-   "fr": "doucement",
-   "hsk": 0
-  },
-  "下": {
-   "pinyin": "xia4",
-   "fr": "en bas",
-   "hsk": 1
-  },
-  "奇怪": {
-   "pinyin": "qi2 guai4",
-   "fr": "étrange",
-   "hsk": 3
-  },
-  "每天": {
-   "pinyin": "mei3 tian1",
-   "fr": "chaque jour",
-   "hsk": 0
   },
   "慢慢": {
    "pinyin": "man4 man4",
    "fr": "lentement",
    "hsk": 0
   },
-  "小声": {
-   "pinyin": "xiao3 sheng1",
-   "fr": "à voix basse",
-   "hsk": 0
-  },
-  "我": {
-   "pinyin": "wo3",
-   "fr": "je",
-   "hsk": 1
-  },
   "三": {
    "pinyin": "San1",
    "fr": "nom San",
    "hsk": 1
   },
-  "便宜": {
-   "pinyin": "bian4 yi2",
-   "fr": "bon marché",
-   "hsk": 1
-  },
-  "能": {
-   "pinyin": "Neng2",
-   "fr": "nom de famille Neng",
-   "hsk": 1
-  },
-  "十一": {
-   "pinyin": "Shi2 Yi1",
-   "fr": "fête nationale chinoise",
-   "hsk": 0
-  },
-  "回家": {
-   "pinyin": "hui2 jia1",
-   "fr": "rentrer",
-   "hsk": 0
-  },
-  "地板": {
-   "pinyin": "di4 ban3",
-   "fr": "sol",
-   "hsk": 0
-  },
-  "没有": {
-   "pinyin": "mei2 you3",
-   "fr": "ne pas avoir",
-   "hsk": 0
-  },
-  "看看": {
-   "pinyin": "kan4 kan5",
-   "fr": "regarder",
-   "hsk": 0
-  },
-  "人": {
-   "pinyin": "ren2",
-   "fr": "personne",
+  "它": {
+   "pinyin": "ta1",
+   "fr": "cela",
    "hsk": 1
   },
   "很": {
@@ -758,119 +466,44 @@
    "fr": "très",
    "hsk": 1
   },
-  "呢": {
-   "pinyin": "ne5",
-   "fr": "particule d'insistance",
-   "hsk": 1
-  },
-  "从来没有": {
-   "pinyin": "cong2 lai2 mei2 you3",
-   "fr": "jamais",
-   "hsk": 0
-  },
-  "就": {
-   "pinyin": "jiu4",
-   "fr": "alors",
+  "门": {
+   "pinyin": "Men2",
+   "fr": "nom de famille Men",
    "hsk": 2
-  },
-  "终于": {
-   "pinyin": "zhong1 yu2",
-   "fr": "enfin",
-   "hsk": 3
-  },
-  "块": {
-   "pinyin": "kuai4",
-   "fr": "morceau",
-   "hsk": 1
-  },
-  "着": {
-   "pinyin": "zhao1",
-   "fr": "toucher",
-   "hsk": 2
-  },
-  "里": {
-   "pinyin": "li3",
-   "fr": "intérieur",
-   "hsk": 1
-  },
-  "晚安": {
-   "pinyin": "wan3 an1",
-   "fr": "bonne nuit",
-   "hsk": 4
-  },
-  "月": {
-   "pinyin": "yue4",
-   "fr": "lune",
-   "hsk": 1
   },
   "以后": {
    "pinyin": "yi3 hou4",
    "fr": "après",
    "hsk": 3
   },
-  "有鬼": {
-   "pinyin": "you3 gui3",
-   "fr": "louche",
+  "：": {
+   "pinyin": "",
+   "fr": "",
    "hsk": 0
   },
-  "地": {
-   "pinyin": "de5",
-   "fr": "suffixe adverbial",
-   "hsk": 2
-  },
-  "做": {
-   "pinyin": "zuo4",
-   "fr": "faire",
+  "一": {
+   "pinyin": "yi1",
+   "fr": "un",
    "hsk": 1
   },
-  "看": {
-   "pinyin": "kan1",
-   "fr": "garder",
-   "hsk": 1
-  },
-  "下地": {
-   "pinyin": "xia4 di4",
-   "fr": "aller aux champs",
-   "hsk": 0
-  },
-  "百": {
-   "pinyin": "Bai3",
-   "fr": "nom de famille Bai",
-   "hsk": 1
-  },
-  "家": {
-   "pinyin": "jia1",
-   "fr": "variante de 傢",
-   "hsk": 1
-  },
-  "楼上": {
-   "pinyin": "lou2 shang4",
-   "fr": "à l'étage",
-   "hsk": 0
+  "回答": {
+   "pinyin": "hui2 da2",
+   "fr": "répondre",
+   "hsk": 3
   },
   "高兴": {
    "pinyin": "gao1 xing4",
    "fr": "content",
    "hsk": 1
   },
-  "是": {
-   "pinyin": "shi4",
-   "fr": "être",
+  "问": {
+   "pinyin": "wen4",
+   "fr": "demander",
    "hsk": 1
   },
-  "我们": {
-   "pinyin": "wo3 men5",
-   "fr": "nous",
-   "hsk": 1
-  },
-  "现在": {
-   "pinyin": "xian4 zai4",
-   "fr": "maintenant",
-   "hsk": 1
-  },
-  "住": {
-   "pinyin": "zhu4",
-   "fr": "habiter",
+  "还": {
+   "pinyin": "Huan2",
+   "fr": "nom de famille Huan",
    "hsk": 1
   },
   "去": {
@@ -878,49 +511,99 @@
    "fr": "aller",
    "hsk": 1
   },
-  "小心": {
-   "pinyin": "xiao3 xin1",
-   "fr": "faire attention",
-   "hsk": 3
-  },
-  "但是": {
-   "pinyin": "dan4 shi4",
-   "fr": "mais",
-   "hsk": 2
-  },
-  "吧": {
-   "pinyin": "ba1",
-   "fr": "particule de suggestion",
+  "说": {
+   "pinyin": "shui4",
+   "fr": "persuader",
    "hsk": 1
   },
-  "小": {
-   "pinyin": "xiao3",
-   "fr": "petit",
-   "hsk": 1
+  "敲门": {
+   "pinyin": "qiao1 men2",
+   "fr": "frapper à la porte",
+   "hsk": 0
   },
   "也": {
    "pinyin": "Ye3",
    "fr": "nom Ye",
    "hsk": 1
   },
+  "我": {
+   "pinyin": "wo3",
+   "fr": "je",
+   "hsk": 1
+  },
+  "不知": {
+   "pinyin": "bu4 zhi1",
+   "fr": "ne pas savoir",
+   "hsk": 0
+  },
+  "帮": {
+   "pinyin": "bang1",
+   "fr": "aider (variante)",
+   "hsk": 2
+  },
+  "晚安": {
+   "pinyin": "wan3 an1",
+   "fr": "bonne nuit",
+   "hsk": 4
+  },
+  "的": {
+   "pinyin": "de5",
+   "fr": "de",
+   "hsk": 1
+  },
+  "做": {
+   "pinyin": "zuo4",
+   "fr": "faire",
+   "hsk": 1
+  },
+  "回家": {
+   "pinyin": "hui2 jia1",
+   "fr": "rentrer",
+   "hsk": 0
+  },
+  "有鬼": {
+   "pinyin": "you3 gui3",
+   "fr": "louche",
+   "hsk": 0
+  },
+  "就": {
+   "pinyin": "jiu4",
+   "fr": "alors",
+   "hsk": 2
+  },
+  "妈妈": {
+   "pinyin": "ma1 ma5",
+   "fr": "maman",
+   "hsk": 1
+  },
+  "楼上": {
+   "pinyin": "lou2 shang4",
+   "fr": "à l'étage",
+   "hsk": 0
+  },
   "可是": {
    "pinyin": "ke3 shi4",
    "fr": "mais",
    "hsk": 3
   },
-  "吗": {
-   "pinyin": "ma2",
-   "fr": "particule interrogative",
+  "块": {
+   "pinyin": "kuai4",
+   "fr": "morceau",
    "hsk": 1
   },
-  "非常": {
-   "pinyin": "fei1 chang2",
-   "fr": "très",
+  "店": {
+   "pinyin": "dian4",
+   "fr": "auberge",
    "hsk": 1
   },
-  "那": {
-   "pinyin": "Na1",
-   "fr": "nom de famille Na",
+  "奇怪": {
+   "pinyin": "qi2 guai4",
+   "fr": "étrange",
+   "hsk": 3
+  },
+  "不": {
+   "pinyin": "bu4",
+   "fr": "ne pas",
    "hsk": 1
   },
   "为什么": {
@@ -928,19 +611,79 @@
    "fr": "pourquoi",
    "hsk": 2
   },
-  "问": {
-   "pinyin": "wen4",
-   "fr": "demander",
+  "着": {
+   "pinyin": "zhao1",
+   "fr": "toucher",
+   "hsk": 2
+  },
+  "道": {
+   "pinyin": "dao4",
+   "fr": "chemin",
+   "hsk": 4
+  },
+  "机器人": {
+   "pinyin": "ji1 qi4 ren2",
+   "fr": "robot",
+   "hsk": 5
+  },
+  "您": {
+   "pinyin": "nin2",
+   "fr": "vous (poli)",
    "hsk": 1
   },
-  "了": {
-   "pinyin": "le5",
-   "fr": "marque du passé",
+  "多": {
+   "pinyin": "duo1",
+   "fr": "beaucoup",
    "hsk": 1
   },
-  "晚上": {
-   "pinyin": "wan3 shang5",
-   "fr": "le soir",
+  "月": {
+   "pinyin": "yue4",
+   "fr": "lune",
+   "hsk": 1
+  },
+  "但是": {
+   "pinyin": "dan4 shi4",
+   "fr": "mais",
+   "hsk": 2
+  },
+  "呢": {
+   "pinyin": "ne5",
+   "fr": "particule d'insistance",
+   "hsk": 1
+  },
+  "拿": {
+   "pinyin": "na2",
+   "fr": "prendre (variante)",
+   "hsk": 2
+  },
+  "电池": {
+   "pinyin": "dian4 chi2",
+   "fr": "pile",
+   "hsk": 5
+  },
+  "”": {
+   "pinyin": "",
+   "fr": "",
+   "hsk": 0
+  },
+  "当然": {
+   "pinyin": "dang1 ran2",
+   "fr": "bien sûr",
+   "hsk": 3
+  },
+  "点": {
+   "pinyin": "dian3",
+   "fr": "tapoter",
+   "hsk": 1
+  },
+  "看看": {
+   "pinyin": "kan4 kan5",
+   "fr": "regarder",
+   "hsk": 0
+  },
+  "是": {
+   "pinyin": "shi4",
+   "fr": "être",
    "hsk": 1
   },
   "开始": {
@@ -948,9 +691,359 @@
    "fr": "commencer",
    "hsk": 2
   },
-  "不知": {
-   "pinyin": "bu4 zhi1",
-   "fr": "ne pas savoir",
+  "家": {
+   "pinyin": "jia1",
+   "fr": "variante de 傢",
+   "hsk": 1
+  },
+  "笑": {
+   "pinyin": "xiao4",
+   "fr": "rire",
+   "hsk": 2
+  },
+  "小心": {
+   "pinyin": "xiao3 xin1",
+   "fr": "faire attention",
+   "hsk": 3
+  },
+  "地板": {
+   "pinyin": "di4 ban3",
+   "fr": "sol",
+   "hsk": 0
+  },
+  "“": {
+   "pinyin": "",
+   "fr": "",
+   "hsk": 0
+  },
+  "下地": {
+   "pinyin": "xia4 di4",
+   "fr": "aller aux champs",
+   "hsk": 0
+  },
+  "明": {
+   "pinyin": "Ming2",
+   "fr": "dynastie Ming",
+   "hsk": 0
+  },
+  "上楼": {
+   "pinyin": "shang4 lou2",
+   "fr": "monter à l'étage",
+   "hsk": 0
+  },
+  "人": {
+   "pinyin": "ren2",
+   "fr": "personne",
+   "hsk": 1
+  },
+  "花钱": {
+   "pinyin": "hua1 qian2",
+   "fr": "dépenser",
+   "hsk": 0
+  },
+  "省钱": {
+   "pinyin": "sheng3 qian2",
+   "fr": "économiser",
+   "hsk": 0
+  },
+  "每天": {
+   "pinyin": "mei3 tian1",
+   "fr": "chaque jour",
+   "hsk": 0
+  },
+  "走": {
+   "pinyin": "zou3",
+   "fr": "marcher",
+   "hsk": 2
+  },
+  "花": {
+   "pinyin": "Hua1",
+   "fr": "nom de famille Hua",
+   "hsk": 2
+  },
+  "没有": {
+   "pinyin": "mei2 you3",
+   "fr": "ne pas avoir",
+   "hsk": 0
+  },
+  "工作": {
+   "pinyin": "gong1 zuo4",
+   "fr": "travailler",
+   "hsk": 1
+  },
+  "都": {
+   "pinyin": "Du1",
+   "fr": "nom de famille Du",
+   "hsk": 1
+  },
+  "小": {
+   "pinyin": "xiao3",
+   "fr": "petit",
+   "hsk": 1
+  },
+  "开": {
+   "pinyin": "kai1",
+   "fr": "ouvrir",
+   "hsk": 1
+  },
+  "便宜": {
+   "pinyin": "bian4 yi2",
+   "fr": "bon marché",
+   "hsk": 1
+  },
+  "跟": {
+   "pinyin": "gen1",
+   "fr": "talon",
+   "hsk": 2
+  },
+  "比": {
+   "pinyin": "Bi3",
+   "fr": "Belgique",
+   "hsk": 2
+  },
+  "什么": {
+   "pinyin": "shen2 me5",
+   "fr": "quoi",
+   "hsk": 1
+  },
+  "板": {
+   "pinyin": "ban3",
+   "fr": "planche",
+   "hsk": 0
+  },
+  "邻居": {
+   "pinyin": "lin2 ju1",
+   "fr": "voisin",
+   "hsk": 3
+  },
+  "现在": {
+   "pinyin": "xian4 zai4",
+   "fr": "maintenant",
+   "hsk": 1
+  },
+  "好": {
+   "pinyin": "hao3",
+   "fr": "bon",
+   "hsk": 1
+  },
+  "一个": {
+   "pinyin": "yi1 ge5",
+   "fr": "un",
+   "hsk": 0
+  },
+  "因为": {
+   "pinyin": "yin1 wei4",
+   "fr": "parce que",
+   "hsk": 2
+  },
+  "看": {
+   "pinyin": "kan1",
+   "fr": "garder",
+   "hsk": 1
+  },
+  "新": {
+   "pinyin": "Xin1",
+   "fr": "nouveau",
+   "hsk": 1
+  },
+  "他": {
+   "pinyin": "ta1",
+   "fr": "il",
+   "hsk": 1
+  },
+  "百": {
+   "pinyin": "Bai3",
+   "fr": "nom de famille Bai",
+   "hsk": 1
+  },
+  "轻轻": {
+   "pinyin": "qing1 qing1",
+   "fr": "doucement",
+   "hsk": 0
+  },
+  "十一": {
+   "pinyin": "Shi2 Yi1",
+   "fr": "fête nationale chinoise",
+   "hsk": 0
+  },
+  "！": {
+   "pinyin": "",
+   "fr": "",
+   "hsk": 0
+  },
+  "心里": {
+   "pinyin": "xin1 li5",
+   "fr": "dans le cœur",
+   "hsk": 3
+  },
+  "从来没有": {
+   "pinyin": "cong2 lai2 mei2 you3",
+   "fr": "jamais",
+   "hsk": 0
+  },
+  "敲": {
+   "pinyin": "qiao1",
+   "fr": "frapper",
+   "hsk": 4
+  },
+  "我们": {
+   "pinyin": "wo3 men5",
+   "fr": "nous",
+   "hsk": 1
+  },
+  "非常": {
+   "pinyin": "fei1 chang2",
+   "fr": "très",
+   "hsk": 1
+  },
+  "。": {
+   "pinyin": "",
+   "fr": "",
+   "hsk": 0
+  },
+  "晚上": {
+   "pinyin": "wan3 shang5",
+   "fr": "le soir",
+   "hsk": 1
+  },
+  "来": {
+   "pinyin": "lai2",
+   "fr": "venir",
+   "hsk": 1
+  },
+  "那": {
+   "pinyin": "Na1",
+   "fr": "nom de famille Na",
+   "hsk": 1
+  },
+  "？": {
+   "pinyin": "",
+   "fr": "",
+   "hsk": 0
+  },
+  "钱": {
+   "pinyin": "Qian2",
+   "fr": "nom de famille Qian",
+   "hsk": 1
+  },
+  "马上": {
+   "pinyin": "ma3 shang4",
+   "fr": "tout de suite",
+   "hsk": 3
+  },
+  "住": {
+   "pinyin": "zhu4",
+   "fr": "habiter",
+   "hsk": 1
+  },
+  "里": {
+   "pinyin": "li3",
+   "fr": "intérieur",
+   "hsk": 1
+  },
+  "终于": {
+   "pinyin": "zhong1 yu2",
+   "fr": "enfin",
+   "hsk": 3
+  },
+  "地": {
+   "pinyin": "de5",
+   "fr": "suffixe adverbial",
+   "hsk": 2
+  },
+  "小声": {
+   "pinyin": "xiao3 sheng1",
+   "fr": "à voix basse",
+   "hsk": 0
+  },
+  "省": {
+   "pinyin": "sheng3",
+   "fr": "économiser",
+   "hsk": 4
+  },
+  "害怕": {
+   "pinyin": "hai4 pa4",
+   "fr": "avoir peur",
+   "hsk": 3
+  },
+  "昨天": {
+   "pinyin": "zuo2 tian1",
+   "fr": "hier",
+   "hsk": 1
+  },
+  "下": {
+   "pinyin": "xia4",
+   "fr": "en bas",
+   "hsk": 1
+  },
+  "买": {
+   "pinyin": "mai3",
+   "fr": "acheter",
+   "hsk": 1
+  },
+  "你": {
+   "pinyin": "ni3",
+   "fr": "tu",
+   "hsk": 1
+  },
+  "吧": {
+   "pinyin": "ba1",
+   "fr": "particule de suggestion",
+   "hsk": 1
+  },
+  "吗": {
+   "pinyin": "ma2",
+   "fr": "particule interrogative",
+   "hsk": 1
+  },
+  "，": {
+   "pinyin": "",
+   "fr": "",
+   "hsk": 0
+  },
+  "位": {
+   "pinyin": "wei4",
+   "fr": "place",
+   "hsk": 2
+  },
+  "这": {
+   "pinyin": "zhe4",
+   "fr": "ceci",
+   "hsk": 1
+  },
+  "是不是": {
+   "pinyin": "shi4 bu5 shi4",
+   "fr": "est-ce que",
+   "hsk": 0
+  },
+  "那天": {
+   "pinyin": "na4 tian1",
+   "fr": "ce jour-là",
+   "hsk": 0
+  },
+  "在": {
+   "pinyin": "zai4",
+   "fr": "être à",
+   "hsk": 1
+  },
+  "多少": {
+   "pinyin": "duo1 shao3",
+   "fr": "combien",
+   "hsk": 1
+  },
+  "了": {
+   "pinyin": "le5",
+   "fr": "marque du passé",
+   "hsk": 1
+  },
+  "能": {
+   "pinyin": "Neng2",
+   "fr": "nom de famille Neng",
+   "hsk": 1
+  },
+  "手里": {
+   "pinyin": "shou3 li3",
+   "fr": "dans la main",
    "hsk": 0
   }
  }
