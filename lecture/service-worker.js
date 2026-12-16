@@ -1,11 +1,11 @@
 /* 阅读 — service worker : tout l'appli hors ligne.
    Le texte et les fichiers sont mis en cache à l'installation. */
-var CACHE = 'hanzi-lecture-v3';
+var CACHE = 'hanzi-lecture-v4';
 var FICHIERS = [
   './',
   './index.html',
-  './assets/app.js?v=3',
-  './assets/style.css?v=3',
+  './assets/app.js?v=4',
+  './assets/style.css?v=4',
   './data/texts.json',
   './manifest.json',
   './assets/icon-192.png',

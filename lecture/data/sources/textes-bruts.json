@@ -496,5 +496,129 @@
       }
     ],
     "id": "texte-8"
+  },
+  {
+    "titre": "老婆饼里没有老婆",
+    "titreFr": "Dans la tarte « femme », il n'y a pas de femme",
+    "niveau": "HSK 4",
+    "phrases": [
+      {
+        "zh": "昨天晚上，我和女朋友的家人去一家四川饭店吃饭。",
+        "fr": "Hier soir, je suis allé dîner dans un restaurant sichuanais avec la famille de ma copine."
+      },
+      {
+        "zh": "她妈妈让我点菜，我说没问题。",
+        "fr": "Sa mère m'a demandé de choisir les plats, j'ai dit que pas de souci."
+      },
+      {
+        "zh": "菜单上有很多奇怪的名字。",
+        "fr": "Sur le menu, il y avait plein de noms bizarres."
+      },
+      {
+        "zh": "我看到“夫妻肺片”，觉得很特别。",
+        "fr": "Je tombe sur « tranches de poumon mari et femme » et je trouve ça très spécial."
+      },
+      {
+        "zh": "我问服务员：“这个菜是给夫妻吃的吗？”",
+        "fr": "Je demande au serveur : « Ce plat, c'est pour les couples mariés ? »"
+      },
+      {
+        "zh": "服务员笑着说：“一个人也可以吃。”",
+        "fr": "Le serveur répond en riant : « On peut en manger même tout seul. »"
+      },
+      {
+        "zh": "接着我点了“麻婆豆腐”，她妈妈突然不笑了。",
+        "fr": "Ensuite je commande du « tofu de la grand-mère », et sa mère arrête de sourire d'un coup."
+      },
+      {
+        "zh": "我想解释，结果又说：“那再来一份老婆饼吧。”",
+        "fr": "Je veux me justifier, mais je rajoute : « Et une tarte “femme”, s'il vous plaît. »"
+      },
+      {
+        "zh": "全桌安静了，女朋友的脸也红了。",
+        "fr": "Toute la table se tait, et ma copine devient toute rouge."
+      },
+      {
+        "zh": "她爸爸问我：“你已经有老婆了吗？”",
+        "fr": "Son père me demande : « Tu as déjà une femme, toi ? »"
+      },
+      {
+        "zh": "我用力摇头，说：“我只是想吃蛋糕！”",
+        "fr": "Je secoue la tête de toutes mes forces : « Je voulais juste manger un gâteau ! »"
+      },
+      {
+        "zh": "服务员又笑了，他说：“老婆饼里没有老婆。”",
+        "fr": "Le serveur rit de nouveau : « Dans la tarte “femme”, il n'y a pas de femme. »"
+      },
+      {
+        "zh": "最后我们点了四个菜，大家吃得很开心。",
+        "fr": "Au final, on a commandé quatre plats et tout le monde s'est régalé."
+      },
+      {
+        "zh": "只有我，回家以后还在想：这家店的菜名真危险。",
+        "fr": "Moi seul, en rentrant, je me dis encore : les noms de plats de ce resto sont vraiment dangereux."
+      }
+    ],
+    "id": "texte-9"
+  },
+  {
+    "titre": "借东西大王",
+    "titreFr": "Le roi de l'emprunt",
+    "niveau": "HSK 4",
+    "phrases": [
+      {
+        "zh": "我的邻居老王最喜欢借东西。",
+        "fr": "Mon voisin Lao Wang adore emprunter des choses."
+      },
+      {
+        "zh": "他借东西从来不还。",
+        "fr": "Il ne rend jamais rien."
+      },
+      {
+        "zh": "星期一早上，他来借我的盐。",
+        "fr": "Lundi matin, il est venu me demander du sel."
+      },
+      {
+        "zh": "中午，他又来借我的雨伞。",
+        "fr": "À midi, il est revenu pour mon parapluie."
+      },
+      {
+        "zh": "晚上，他连我的自行车也借走了。",
+        "fr": "Le soir, il a même emporté mon vélo."
+      },
+      {
+        "zh": "我笑着问他：“你什么时候还我？”",
+        "fr": "Je lui ai demandé en souriant : « Quand est-ce que tu me rends tout ça ? »"
+      },
+      {
+        "zh": "他说：“别着急，下次一定还。”",
+        "fr": "Il m'a dit : « Ne t'inquiète pas, la prochaine fois, c'est promis. »"
+      },
+      {
+        "zh": "第二天早上，他又来敲门。",
+        "fr": "Le lendemain matin, il a encore frappé à ma porte."
+      },
+      {
+        "zh": "这次他想借我的卡车。",
+        "fr": "Cette fois, il voulait emprunter mon camion."
+      },
+      {
+        "zh": "我问他：“那你的卡车呢？”",
+        "fr": "Je lui ai demandé : « Et ton camion, il est où ? »"
+      },
+      {
+        "zh": "他说：“我的卡车也借给别人了。”",
+        "fr": "Il m'a répondu : « Je l'ai aussi prêté à quelqu'un d'autre. »"
+      },
+      {
+        "zh": "我问：“那你借卡车做什么？”",
+        "fr": "« Et tu veux faire quoi avec un camion ? »"
+      },
+      {
+        "zh": "他高兴地说：“我要把你的东西一次都还给你！”",
+        "fr": "Tout content, il a dit : « Je vais te rendre toutes tes affaires d'un seul coup ! »"
+      }
+    ],
+    "id": "texte-10"
   }
 ]

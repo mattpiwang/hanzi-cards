@@ -438,262 +438,2182 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "我的猫什么都懂",
+   "titreFr": "Mon chat comprend tout",
+   "niveau": "HSK 2",
+   "phrases": [
+    {
+     "zh": "我家的猫很聪明。",
+     "fr": "Mon chat est très intelligent.",
+     "mots": [
+      "我",
+      "家的",
+      "猫",
+      "很",
+      "聪明",
+      "。"
+     ]
+    },
+    {
+     "zh": "我说的话，它都听得懂。",
+     "fr": "Il comprend tout ce que je dis.",
+     "mots": [
+      "我",
+      "说",
+      "的话",
+      "，",
+      "它",
+      "都",
+      "听得懂",
+      "。"
+     ]
+    },
+    {
+     "zh": "我说“吃饭了！”，它马上跑过来。",
+     "fr": "Quand je dis « à table ! », il accourt.",
+     "mots": [
+      "我",
+      "说",
+      "“",
+      "吃饭",
+      "了",
+      "！",
+      "”",
+      "，",
+      "它",
+      "马上",
+      "跑",
+      "过来",
+      "。"
+     ]
+    },
+    {
+     "zh": "我说“睡觉了！”，它就跳上我的床。",
+     "fr": "Quand je dis « au lit ! », il saute sur mon lit.",
+     "mots": [
+      "我",
+      "说",
+      "“",
+      "睡觉",
+      "了",
+      "！",
+      "”",
+      "，",
+      "它",
+      "就",
+      "跳",
+      "上",
+      "我",
+      "的",
+      "床",
+      "。"
+     ]
+    },
+    {
+     "zh": "我说“对不起”，它就用头碰碰我的手。",
+     "fr": "Quand je dis « pardon », il me touche la main avec la tête.",
+     "mots": [
+      "我",
+      "说",
+      "“",
+      "对不起",
+      "”",
+      "，",
+      "它",
+      "就",
+      "用",
+      "头",
+      "碰",
+      "碰",
+      "我",
+      "的",
+      "手",
+      "。"
+     ]
+    },
+    {
+     "zh": "但是，它不知道自己的名字。",
+     "fr": "Mais il ne connaît pas son nom.",
+     "mots": [
+      "但是",
+      "，",
+      "它",
+      "不知",
+      "道",
+      "自己",
+      "的",
+      "名字",
+      "。"
+     ]
+    },
+    {
+     "zh": "我叫它“小黑”，它看我一眼，不动。",
+     "fr": "Je l'appelle « Xiao Hei » : il me lance un regard et ne bouge pas.",
+     "mots": [
+      "我",
+      "叫",
+      "它",
+      "“",
+      "小",
+      "黑",
+      "”",
+      "，",
+      "它",
+      "看",
+      "我",
+      "一眼",
+      "，",
+      "不动",
+      "。"
+     ]
+    },
+    {
+     "zh": "我叫它“咪咪”，它也不理我。",
+     "fr": "Je l'appelle « Mimi » : il m'ignore aussi.",
+     "mots": [
+      "我",
+      "叫",
+      "它",
+      "“",
+      "咪咪",
+      "”",
+      "，",
+      "它",
+      "也",
+      "不理",
+      "我",
+      "。"
+     ]
+    },
+    {
+     "zh": "我叫它“老板”，它看看我，又睡了。",
+     "fr": "Je l'appelle « patron » : il me regarde et se rendort.",
+     "mots": [
+      "我",
+      "叫",
+      "它",
+      "“",
+      "老板",
+      "”",
+      "，",
+      "它",
+      "看看",
+      "我",
+      "，",
+      "又",
+      "睡",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "昨天我很生气，说：“你再这样，我就不要你了！”",
+     "fr": "Hier, furieux, je lui ai dit : « Si tu continues, je te laisse tomber ! »",
+     "mots": [
+      "昨天",
+      "我",
+      "很",
+      "生气",
+      "，",
+      "说",
+      "：",
+      "“",
+      "你",
+      "再",
+      "这样",
+      "，",
+      "我",
+      "就",
+      "不要",
+      "你",
+      "了",
+      "！",
+      "”"
+     ]
+    },
+    {
+     "zh": "它听了，慢慢地走到门口，回头看我。",
+     "fr": "En entendant ça, il est allé lentement jusqu'à la porte et s'est retourné vers moi.",
+     "mots": [
+      "它",
+      "听",
+      "了",
+      "，",
+      "慢慢",
+      "地",
+      "走",
+      "到",
+      "门口",
+      "，",
+      "回头",
+      "看",
+      "我",
+      "。"
+     ]
+    },
+    {
+     "zh": "我马上说：“我开玩笑的！”",
+     "fr": "J'ai tout de suite dit : « Je plaisantais ! »",
+     "mots": [
+      "我",
+      "马上",
+      "说",
+      "：",
+      "“",
+      "我",
+      "开玩笑",
+      "的",
+      "！",
+      "”"
+     ]
+    },
+    {
+     "zh": "它回来了，坐在我的腿上，好像什么也没发生。",
+     "fr": "Il est revenu s'asseoir sur mes genoux, comme si de rien n'était.",
+     "mots": [
+      "它",
+      "回来",
+      "了",
+      "，",
+      "坐",
+      "在",
+      "我",
+      "的",
+      "腿",
+      "上",
+      "，",
+      "好像",
+      "什么",
+      "也",
+      "没",
+      "发生",
+      "。"
+     ]
+    },
+    {
+     "zh": "我明白了：它什么都懂，只是不喜欢“小黑”这个名字。",
+     "fr": "J'ai compris : il comprend tout, il déteste juste le nom « Xiao Hei ».",
+     "mots": [
+      "我",
+      "明白",
+      "了",
+      "：",
+      "它",
+      "什么",
+      "都",
+      "懂",
+      "，",
+      "只是",
+      "不",
+      "喜欢",
+      "“",
+      "小",
+      "黑",
+      "”",
+      "这个",
+      "名字",
+      "。"
+     ]
+    }
+   ],
+   "id": "texte-3"
+  },
+  {
+   "titre": "小猫在哪儿？",
+   "titreFr": "Où est le chat ?",
+   "niveau": "HSK 2",
+   "phrases": [
+    {
+     "zh": "昨天是小美的生日。",
+     "fr": "Hier, c'était l'anniversaire de Xiaomei.",
+     "mots": [
+      "昨天",
+      "是",
+      "小",
+      "美的",
+      "生日",
+      "。"
+     ]
+    },
+    {
+     "zh": "小明去她家，一起过生日。",
+     "fr": "Xiaoming est allé chez elle pour fêter ça avec elle.",
+     "mots": [
+      "小",
+      "明",
+      "去",
+      "她",
+      "家",
+      "，",
+      "一起",
+      "过生日",
+      "。"
+     ]
+    },
+    {
+     "zh": "他想给小美一个很好的礼物。",
+     "fr": "Il voulait offrir un très bon cadeau à Xiaomei.",
+     "mots": [
+      "他",
+      "想",
+      "给",
+      "小",
+      "美",
+      "一个",
+      "很",
+      "好",
+      "的",
+      "礼物",
+      "。"
+     ]
+    },
+    {
+     "zh": "他在商店看了很长时间，买了一个盒子。",
+     "fr": "Il a passé un long moment au magasin et a acheté une boîte.",
+     "mots": [
+      "他",
+      "在",
+      "商店",
+      "看",
+      "了",
+      "很",
+      "长",
+      "时间",
+      "，",
+      "买",
+      "了",
+      "一个",
+      "盒子",
+      "。"
+     ]
+    },
+    {
+     "zh": "盒子里是一只小猫。",
+     "fr": "Dans la boîte, il y avait un petit chat.",
+     "mots": [
+      "盒子",
+      "里",
+      "是",
+      "一",
+      "只",
+      "小猫",
+      "。"
+     ]
+    },
+    {
+     "zh": "小猫很漂亮，也很安静。",
+     "fr": "Le chat était très beau et très calme.",
+     "mots": [
+      "小猫",
+      "很",
+      "漂亮",
+      "，",
+      "也",
+      "很",
+      "安静",
+      "。"
+     ]
+    },
+    {
+     "zh": "到了小美家，大家都在送礼物。",
+     "fr": "Arrivé chez Xiaomei, tout le monde offrait des cadeaux.",
+     "mots": [
+      "到了",
+      "小",
+      "美",
+      "家",
+      "，",
+      "大家",
+      "都",
+      "在",
+      "送礼",
+      "物",
+      "。"
+     ]
+    },
+    {
+     "zh": "小明很高兴，盒子放在桌子上。",
+     "fr": "Xiaoming était tout content, et la boîte était posée sur la table.",
+     "mots": [
+      "小",
+      "明",
+      "很",
+      "高兴",
+      "，",
+      "盒子",
+      "放",
+      "在",
+      "桌子",
+      "上",
+      "。"
+     ]
+    },
+    {
+     "zh": "小美打开盒子，里面什么也没有。",
+     "fr": "Xiaomei a ouvert la boîte : il n'y avait rien dedans.",
+     "mots": [
+      "小",
+      "美",
+      "打开",
+      "盒子",
+      "，",
+      "里面",
+      "什么",
+      "也",
+      "没有",
+      "。"
+     ]
+    },
+    {
+     "zh": "大家都看着小明，不说话。",
+     "fr": "Tout le monde regardait Xiaoming sans rien dire.",
+     "mots": [
+      "大家",
+      "都",
+      "看",
+      "着",
+      "小",
+      "明",
+      "，",
+      "不",
+      "说话",
+      "。"
+     ]
+    },
+    {
+     "zh": "这时候，一只小猫从蛋糕里跳了出来！",
+     "fr": "À ce moment-là, un petit chat a surgi du gâteau !",
+     "mots": [
+      "这时",
+      "候",
+      "，",
+      "一",
+      "只",
+      "小猫",
+      "从",
+      "蛋糕",
+      "里",
+      "跳",
+      "了",
+      "出来",
+      "！"
+     ]
+    },
+    {
+     "zh": "小猫很早就跑出来了，还吃了一些蛋糕。",
+     "fr": "Le chat s'était échappé bien plus tôt, et il avait même mangé une partie du gâteau.",
+     "mots": [
+      "小猫",
+      "很",
+      "早就",
+      "跑出",
+      "来",
+      "了",
+      "，",
+      "还",
+      "吃",
+      "了",
+      "一些",
+      "蛋糕",
+      "。"
+     ]
+    },
+    {
+     "zh": "小美笑了，说这是她最喜欢的礼物。",
+     "fr": "Xiaomei a éclaté de rire et a dit que c'était son cadeau préféré.",
+     "mots": [
+      "小",
+      "美",
+      "笑",
+      "了",
+      "，",
+      "说",
+      "这",
+      "是",
+      "她",
+      "最",
+      "喜欢",
+      "的",
+      "礼物",
+      "。"
+     ]
+    },
+    {
+     "zh": "小明也笑了，可是他今天没有蛋糕吃了。",
+     "fr": "Xiaoming a ri aussi, mais aujourd'hui, plus de gâteau pour lui.",
+     "mots": [
+      "小",
+      "明",
+      "也",
+      "笑",
+      "了",
+      "，",
+      "可是",
+      "他",
+      "今天",
+      "没有",
+      "蛋糕",
+      "吃",
+      "了",
+      "。"
+     ]
+    }
+   ],
+   "id": "texte-4"
+  },
+  {
+   "titre": "一把伞，三个人",
+   "titreFr": "Un parapluie pour trois",
+   "niveau": "HSK 2",
+   "phrases": [
+    {
+     "zh": "今天下午下雨了。",
+     "fr": "Cet après-midi, il a plu.",
+     "mots": [
+      "今天",
+      "下午",
+      "下雨",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "我没有带伞。",
+     "fr": "Je n'avais pas pris de parapluie.",
+     "mots": [
+      "我",
+      "没有",
+      "带",
+      "伞",
+      "。"
+     ]
+    },
+    {
+     "zh": "我的朋友小王有一把伞。",
+     "fr": "Mon ami Xiao Wang a un parapluie.",
+     "mots": [
+      "我",
+      "的",
+      "朋友",
+      "小",
+      "王",
+      "有",
+      "一",
+      "把",
+      "伞",
+      "。"
+     ]
+    },
+    {
+     "zh": "可是我的同学小李也没有伞。",
+     "fr": "Mais ma camarade Xiao Li n'en a pas non plus.",
+     "mots": [
+      "可是",
+      "我",
+      "的",
+      "同学",
+      "小",
+      "李",
+      "也",
+      "没有",
+      "伞",
+      "。"
+     ]
+    },
+    {
+     "zh": "我们三个人只有一把伞。",
+     "fr": "À nous trois, on n'a qu'un seul parapluie.",
+     "mots": [
+      "我们",
+      "三",
+      "个人",
+      "只有",
+      "一",
+      "把",
+      "伞",
+      "。"
+     ]
+    },
+    {
+     "zh": "小王说：“我们一起走吧！”",
+     "fr": "Xiao Wang dit : « On y va ensemble ! »",
+     "mots": [
+      "小",
+      "王",
+      "说",
+      "：",
+      "“",
+      "我们",
+      "一起",
+      "走",
+      "吧",
+      "！",
+      "”"
+     ]
+    },
+    {
+     "zh": "我站在伞下面，小李站在小王的旁边。",
+     "fr": "Je me mets sous le parapluie, Xiao Li se place à côté de Xiao Wang.",
+     "mots": [
+      "我",
+      "站",
+      "在",
+      "伞下",
+      "面",
+      "，",
+      "小",
+      "李",
+      "站",
+      "在",
+      "小",
+      "王",
+      "的",
+      "旁边",
+      "。"
+     ]
+    },
+    {
+     "zh": "雨很大，我们走得很快。",
+     "fr": "Il pleut fort, on marche vite.",
+     "mots": [
+      "雨",
+      "很",
+      "大",
+      "，",
+      "我们",
+      "走",
+      "得很",
+      "快",
+      "。"
+     ]
+    },
+    {
+     "zh": "到学校的时候，小李的衣服上有很多水。",
+     "fr": "En arrivant à l'école, les vêtements de Xiao Li sont pleins d'eau.",
+     "mots": [
+      "到",
+      "学校",
+      "的",
+      "时候",
+      "，",
+      "小",
+      "李",
+      "的",
+      "衣服",
+      "上",
+      "有",
+      "很",
+      "多",
+      "水",
+      "。"
+     ]
+    },
+    {
+     "zh": "我的书包上也有一点水。",
+     "fr": "Mon sac aussi est un peu trempé.",
+     "mots": [
+      "我",
+      "的",
+      "书包",
+      "上",
+      "也",
+      "有一点",
+      "水",
+      "。"
+     ]
+    },
+    {
+     "zh": "小王的头发上一点水也没有。",
+     "fr": "Sur les cheveux de Xiao Wang, pas une goutte d'eau.",
+     "mots": [
+      "小",
+      "王",
+      "的",
+      "头发",
+      "上",
+      "一点",
+      "水",
+      "也",
+      "没有",
+      "。"
+     ]
+    },
+    {
+     "zh": "我和小李看了看，一起拿走了小王的伞。",
+     "fr": "Xiao Li et moi, on s'est regardés, et on est partis avec le parapluie de Xiao Wang.",
+     "mots": [
+      "我",
+      "和",
+      "小",
+      "李",
+      "看",
+      "了",
+      "看",
+      "，",
+      "一起",
+      "拿走",
+      "了",
+      "小",
+      "王",
+      "的",
+      "伞",
+      "。"
+     ]
+    },
+    {
+     "zh": "小王在后面说：“等等我！”",
+     "fr": "Xiao Wang, resté derrière, crie : « Attendez-moi ! »",
+     "mots": [
+      "小",
+      "王",
+      "在后",
+      "面",
+      "说",
+      "：",
+      "“",
+      "等等",
+      "我",
+      "！",
+      "”"
+     ]
+    }
+   ],
+   "id": "texte-5"
+  },
+  {
+   "titre": "箱子比我先到",
+   "titreFr": "Ma valise est arrivée avant moi",
+   "niveau": "HSK 3",
+   "phrases": [
+    {
+     "zh": "早上八点，我在火车站买了一杯咖啡。",
+     "fr": "À huit heures du matin, j'ai acheté un café à la gare.",
+     "mots": [
+      "早上",
+      "八",
+      "点",
+      "，",
+      "我",
+      "在",
+      "火车站",
+      "买",
+      "了",
+      "一",
+      "杯",
+      "咖啡",
+      "。"
+     ]
+    },
+    {
+     "zh": "火车八点十五分开，我看了看手表，觉得还有时间。",
+     "fr": "Le train partait à huit heures quinze ; j'ai regardé ma montre et je me suis dit que j'avais encore le temps.",
+     "mots": [
+      "火车",
+      "八",
+      "点",
+      "十五",
+      "分开",
+      "，",
+      "我",
+      "看",
+      "了",
+      "看",
+      "手表",
+      "，",
+      "觉得",
+      "还有",
+      "时间",
+      "。"
+     ]
+    },
+    {
+     "zh": "我把箱子放在椅子旁边，然后去给朋友打电话。",
+     "fr": "J'ai posé ma valise à côté de la chaise, puis je suis allé appeler un ami.",
+     "mots": [
+      "我",
+      "把",
+      "箱子",
+      "放",
+      "在",
+      "椅子",
+      "旁边",
+      "，",
+      "然后",
+      "去",
+      "给",
+      "朋友",
+      "打电话",
+      "。"
+     ]
+    },
+    {
+     "zh": "电话里，朋友讲了一件特别开心的事，我笑了很久。",
+     "fr": "Au téléphone, mon ami m'a raconté une histoire vraiment drôle et j'ai ri longuement.",
+     "mots": [
+      "电话",
+      "里",
+      "，",
+      "朋友",
+      "讲",
+      "了",
+      "一",
+      "件",
+      "特别",
+      "开心",
+      "的",
+      "事",
+      "，",
+      "我",
+      "笑",
+      "了",
+      "很",
+      "久",
+      "。"
+     ]
+    },
+    {
+     "zh": "等我回来的时候，椅子旁边什么都没有了。",
+     "fr": "À mon retour, il n'y avait plus rien à côté de la chaise.",
+     "mots": [
+      "等",
+      "我",
+      "回来",
+      "的",
+      "时候",
+      "，",
+      "椅子",
+      "旁边",
+      "什么",
+      "都",
+      "没有",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "我的咖啡还在，可是箱子不见了！",
+     "fr": "Mon café était toujours là, mais ma valise avait disparu !",
+     "mots": [
+      "我",
+      "的",
+      "咖啡",
+      "还",
+      "在",
+      "，",
+      "可是",
+      "箱子",
+      "不见了",
+      "！"
+     ]
+    },
+    {
+     "zh": "我马上问旁边的工作人员：“您看见我的箱子了吗？”",
+     "fr": "J'ai tout de suite demandé à l'employé juste à côté : « Vous avez vu ma valise ? »",
+     "mots": [
+      "我",
+      "马上",
+      "问",
+      "旁边",
+      "的",
+      "工作人员",
+      "：",
+      "“",
+      "您",
+      "看见",
+      "我",
+      "的",
+      "箱子",
+      "了",
+      "吗",
+      "？",
+      "”"
+     ]
+    },
+    {
+     "zh": "他指着远方的火车，笑着说：“它刚跟车走了。”",
+     "fr": "Il a pointé le train au loin et m'a dit en riant : « Elle vient de partir avec le train. »",
+     "mots": [
+      "他",
+      "指",
+      "着",
+      "远方",
+      "的",
+      "火车",
+      "，",
+      "笑",
+      "着",
+      "说",
+      "：",
+      "“",
+      "它",
+      "刚",
+      "跟",
+      "车",
+      "走",
+      "了",
+      "。",
+      "”"
+     ]
+    },
+    {
+     "zh": "我跑到火车旁边的时候，火车已经开得很远了。",
+     "fr": "Quand j'ai couru jusqu'au train, il était déjà très loin.",
+     "mots": [
+      "我",
+      "跑",
+      "到",
+      "火车",
+      "旁边",
+      "的",
+      "时候",
+      "，",
+      "火车",
+      "已经",
+      "开",
+      "得很",
+      "远",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "最奇怪的是，我的车票也在箱子里。",
+     "fr": "Le plus bizarre, c'est que mon billet était aussi dans la valise.",
+     "mots": [
+      "最",
+      "奇怪",
+      "的",
+      "是",
+      "，",
+      "我",
+      "的",
+      "车票",
+      "也",
+      "在",
+      "箱子",
+      "里",
+      "。"
+     ]
+    },
+    {
+     "zh": "我穿了一件外套站在风里，不知道应该笑还是哭。",
+     "fr": "Je me suis retrouvé en manteau dans le vent, sans savoir si je devais rire ou pleurer.",
+     "mots": [
+      "我",
+      "穿",
+      "了",
+      "一",
+      "件",
+      "外套",
+      "站",
+      "在",
+      "风",
+      "里",
+      "，",
+      "不知",
+      "道",
+      "应该",
+      "笑",
+      "还是",
+      "哭",
+      "。"
+     ]
+    },
+    {
+     "zh": "还好，箱子上写着我的名字和电话号码。",
+     "fr": "Heureusement, il y avait mon nom et mon numéro de téléphone sur la valise.",
+     "mots": [
+      "还好",
+      "，",
+      "箱子",
+      "上",
+      "写",
+      "着",
+      "我",
+      "的",
+      "名字",
+      "和",
+      "电话",
+      "号码",
+      "。"
+     ]
+    },
+    {
+     "zh": "下午，工作人员给我打电话：“您的箱子到北京了，它比您快。”",
+     "fr": "L'après-midi, l'employé m'a appelé : « Votre valise est arrivée à Pékin, elle est plus rapide que vous. »",
+     "mots": [
+      "下午",
+      "，",
+      "工作人员",
+      "给",
+      "我",
+      "打电话",
+      "：",
+      "“",
+      "您",
+      "的",
+      "箱子",
+      "到",
+      "北京",
+      "了",
+      "，",
+      "它",
+      "比",
+      "您",
+      "快",
+      "。",
+      "”"
+     ]
+    },
+    {
+     "zh": "第二天，我坐下一班火车去北京，去看我的箱子。",
+     "fr": "Le lendemain, j'ai pris le train suivant pour Pékin, pour aller voir ma valise.",
+     "mots": [
+      "第二天",
+      "，",
+      "我",
+      "坐下",
+      "一",
+      "班",
+      "火车",
+      "去",
+      "北京",
+      "，",
+      "去",
+      "看",
+      "我",
+      "的",
+      "箱子",
+      "。"
+     ]
+    }
+   ],
+   "id": "texte-6"
+  },
+  {
+   "titre": "小谎话长大了",
+   "titreFr": "Le petit mensonge a grandi",
+   "niveau": "HSK 3",
+   "phrases": [
+    {
+     "zh": "星期一早上，我不想去上课。",
+     "fr": "Lundi matin, je n'avais pas envie d'aller en cours.",
+     "mots": [
+      "星期一",
+      "早上",
+      "，",
+      "我",
+      "不想",
+      "去",
+      "上课",
+      "。"
+     ]
+    },
+    {
+     "zh": "我给老师发了一个消息：我生病了。",
+     "fr": "J'ai envoyé un message à ma prof : je suis malade.",
+     "mots": [
+      "我",
+      "给",
+      "老师",
+      "发",
+      "了",
+      "一个",
+      "消息",
+      "：",
+      "我",
+      "生病",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "老师马上回消息，说他很担心我。",
+     "fr": "Elle m'a répondu tout de suite qu'elle s'inquiétait pour moi.",
+     "mots": [
+      "老师",
+      "马上",
+      "回",
+      "消息",
+      "，",
+      "说",
+      "他",
+      "很",
+      "担心",
+      "我",
+      "。"
+     ]
+    },
+    {
+     "zh": "为了让他相信，我又写：我还发烧了。",
+     "fr": "Pour qu'elle me croie, j'ai ajouté : j'ai aussi de la fièvre.",
+     "mots": [
+      "为了",
+      "让",
+      "他",
+      "相信",
+      "，",
+      "我",
+      "又",
+      "写",
+      "：",
+      "我",
+      "还",
+      "发烧",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "下午，同班的几个同学来看我。",
+     "fr": "L'après-midi, quelques camarades de ma classe sont venus me voir.",
+     "mots": [
+      "下午",
+      "，",
+      "同班",
+      "的",
+      "几个",
+      "同学",
+      "来",
+      "看",
+      "我",
+      "。"
+     ]
+    },
+    {
+     "zh": "我只好躺在床上，说我真的很难受。",
+     "fr": "J'ai dû rester allongé et leur dire que j'allais vraiment mal.",
+     "mots": [
+      "我",
+      "只好",
+      "躺",
+      "在",
+      "床",
+      "上",
+      "，",
+      "说",
+      "我",
+      "真的",
+      "很",
+      "难受",
+      "。"
+     ]
+    },
+    {
+     "zh": "第二天，更多的同学来了，还带了很多水果。",
+     "fr": "Le lendemain, il en est venu encore plus, avec plein de fruits.",
+     "mots": [
+      "第二天",
+      "，",
+      "更",
+      "多",
+      "的",
+      "同学",
+      "来",
+      "了",
+      "，",
+      "还",
+      "带",
+      "了",
+      "很",
+      "多",
+      "水果",
+      "。"
+     ]
+    },
+    {
+     "zh": "我有点儿不好意思，说他们可能会生病。",
+     "fr": "Un peu gêné, je leur ai dit qu'ils risquaient d'attraper quelque chose.",
+     "mots": [
+      "我",
+      "有点儿",
+      "不好意思",
+      "，",
+      "说",
+      "他们",
+      "可能",
+      "会",
+      "生病",
+      "。"
+     ]
+    },
+    {
+     "zh": "他们听了就跑，水果都忘在我家了。",
+     "fr": "En entendant ça, ils ont filé en courant et ont oublié les fruits chez moi.",
+     "mots": [
+      "他们",
+      "听",
+      "了",
+      "就",
+      "跑",
+      "，",
+      "水果",
+      "都",
+      "忘",
+      "在",
+      "我",
+      "家",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "现在同学们每天打电话，问我好点儿了吗。",
+     "fr": "Maintenant, mes camarades m'appellent chaque jour pour demander si ça va mieux.",
+     "mots": [
+      "现在",
+      "同学",
+      "们",
+      "每天",
+      "打电话",
+      "，",
+      "问",
+      "我",
+      "好",
+      "点儿",
+      "了",
+      "吗",
+      "。"
+     ]
+    },
+    {
+     "zh": "其实我早就好了，但是我不知道怎么回答。",
+     "fr": "En fait, je suis guéri depuis longtemps, mais je ne sais plus quoi répondre.",
+     "mots": [
+      "其实",
+      "我",
+      "早就",
+      "好",
+      "了",
+      "，",
+      "但是",
+      "我",
+      "不知",
+      "道",
+      "怎么",
+      "回答",
+      "。"
+     ]
+    },
+    {
+     "zh": "但是老师说，他明天要来我家看我。",
+     "fr": "Mais ma prof a dit qu'elle viendrait me voir à la maison demain.",
+     "mots": [
+      "但是",
+      "老师",
+      "说",
+      "，",
+      "他",
+      "明天",
+      "要",
+      "来",
+      "我",
+      "家",
+      "看",
+      "我",
+      "。"
+     ]
+    },
+    {
+     "zh": "今天晚上，我觉得自己好像真的病了，因为我太紧张了。",
+     "fr": "Ce soir, j'ai l'impression d'être vraiment malade, tellement je stresse.",
+     "mots": [
+      "今天",
+      "晚上",
+      "，",
+      "我",
+      "觉得",
+      "自己",
+      "好像",
+      "真的",
+      "病",
+      "了",
+      "，",
+      "因为",
+      "我",
+      "太",
+      "紧张",
+      "了",
+      "。"
+     ]
+    }
+   ],
+   "id": "texte-7"
+  },
+  {
+   "titre": "我的电脑很会选时间",
+   "titreFr": "Mon ordinateur a le chic pour choisir le mauvais moment",
+   "niveau": "HSK 3",
+   "phrases": [
+    {
+     "zh": "我的电脑有一个奇怪的习惯。",
+     "fr": "Mon ordinateur a une drôle d'habitude.",
+     "mots": [
+      "我",
+      "的",
+      "电脑",
+      "有",
+      "一个",
+      "奇怪",
+      "的",
+      "习惯",
+      "。"
+     ]
+    },
+    {
+     "zh": "每次我快要写完作业，它就会关机。",
+     "fr": "Chaque fois que je suis sur le point de finir mes devoirs, il s'éteint.",
+     "mots": [
+      "每次",
+      "我",
+      "快要",
+      "写完",
+      "作业",
+      "，",
+      "它",
+      "就",
+      "会",
+      "关机",
+      "。"
+     ]
+    },
+    {
+     "zh": "昨天，我写了三个小时的文章。",
+     "fr": "Hier, j'ai passé trois heures à écrire un texte.",
+     "mots": [
+      "昨天",
+      "，",
+      "我",
+      "写",
+      "了",
+      "三",
+      "个",
+      "小时",
+      "的",
+      "文章",
+      "。"
+     ]
+    },
+    {
+     "zh": "我刚写完最后一个字，还没来得及高兴。",
+     "fr": "Je venais d'écrire le dernier mot, je n'avais même pas eu le temps de me réjouir.",
+     "mots": [
+      "我",
+      "刚",
+      "写完",
+      "最后",
+      "一个",
+      "字",
+      "，",
+      "还",
+      "没",
+      "来得及",
+      "高兴",
+      "。"
+     ]
+    },
+    {
+     "zh": "就在这个时候，电脑突然变黑了。",
+     "fr": "C'est pile à ce moment-là que l'écran est devenu tout noir.",
+     "mots": [
+      "就",
+      "在",
+      "这个",
+      "时候",
+      "，",
+      "电脑",
+      "突然",
+      "变黑",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "我等了一分钟，它才慢慢地打开。",
+     "fr": "J'ai attendu une minute avant qu'il se rallume lentement.",
+     "mots": [
+      "我等",
+      "了",
+      "一",
+      "分钟",
+      "，",
+      "它",
+      "才",
+      "慢慢",
+      "地",
+      "打开",
+      "。"
+     ]
+    },
+    {
+     "zh": "可是，我的文章一个字也没有了。",
+     "fr": "Mais de mon texte, il ne restait plus un seul mot.",
+     "mots": [
+      "可是",
+      "，",
+      "我",
+      "的",
+      "文章",
+      "一个",
+      "字",
+      "也",
+      "没有",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "我对自己说：没关系，下次一定要先存。",
+     "fr": "Je me suis dit : pas grave, la prochaine fois j'enregistre d'abord.",
+     "mots": [
+      "我",
+      "对",
+      "自己",
+      "说",
+      "：",
+      "没关系",
+      "，",
+      "下次",
+      "一定",
+      "要",
+      "先",
+      "存",
+      "。"
+     ]
+    },
+    {
+     "zh": "今天早上，我又写了两个小时。",
+     "fr": "Ce matin, j'ai encore écrit pendant deux heures.",
+     "mots": [
+      "今天",
+      "早上",
+      "，",
+      "我",
+      "又",
+      "写",
+      "了",
+      "两",
+      "个",
+      "小时",
+      "。"
+     ]
+    },
+    {
+     "zh": "这一次，我一边写一边存，特别小心。",
+     "fr": "Cette fois, j'enregistrais au fur et à mesure, très prudent.",
+     "mots": [
+      "这",
+      "一次",
+      "，",
+      "我",
+      "一边",
+      "写",
+      "一边",
+      "存",
+      "，",
+      "特别",
+      "小心",
+      "。"
+     ]
+    },
+    {
+     "zh": "我刚写完，电脑响了一声，然后马上又黑了。",
+     "fr": "À peine avais-je fini qu'il a fait un petit bruit, puis il est redevenu noir aussitôt.",
+     "mots": [
+      "我",
+      "刚",
+      "写完",
+      "，",
+      "电脑",
+      "响",
+      "了",
+      "一声",
+      "，",
+      "然后",
+      "马上",
+      "又",
+      "黑",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "我生气地低下头，看见妹妹的手在桌子下面。",
+     "fr": "Furieux, j'ai baissé les yeux et j'ai vu la main de ma petite sœur sous la table.",
+     "mots": [
+      "我",
+      "生气",
+      "地",
+      "低下",
+      "头",
+      "，",
+      "看见",
+      "妹妹",
+      "的",
+      "手",
+      "在",
+      "桌子",
+      "下面",
+      "。"
+     ]
+    },
+    {
+     "zh": "她笑着说：“哥哥，你的电脑太累了，我让它休息一下。”",
+     "fr": "Elle a dit en riant : « Grand frère, ton ordinateur est trop fatigué, je le laisse se reposer un peu. »",
+     "mots": [
+      "她",
+      "笑",
+      "着",
+      "说",
+      "：",
+      "“",
+      "哥哥",
+      "，",
+      "你",
+      "的",
+      "电脑",
+      "太",
+      "累",
+      "了",
+      "，",
+      "我",
+      "让",
+      "它",
+      "休息",
+      "一下",
+      "。",
+      "”"
+     ]
+    },
+    {
+     "zh": "现在，我的文章都存在妈妈的电脑里。",
+     "fr": "Maintenant, tous mes textes sont enregistrés dans l'ordinateur de maman.",
+     "mots": [
+      "现在",
+      "，",
+      "我",
+      "的",
+      "文章",
+      "都",
+      "存在",
+      "妈妈",
+      "的",
+      "电脑",
+      "里",
+      "。"
+     ]
+    }
+   ],
+   "id": "texte-8"
+  },
+  {
+   "titre": "老婆饼里没有老婆",
+   "titreFr": "Dans la tarte « femme », il n'y a pas de femme",
+   "niveau": "HSK 4",
+   "phrases": [
+    {
+     "zh": "昨天晚上，我和女朋友的家人去一家四川饭店吃饭。",
+     "fr": "Hier soir, je suis allé dîner dans un restaurant sichuanais avec la famille de ma copine.",
+     "mots": [
+      "昨天",
+      "晚上",
+      "，",
+      "我",
+      "和",
+      "女朋友",
+      "的",
+      "家人",
+      "去",
+      "一家",
+      "四川",
+      "饭店",
+      "吃饭",
+      "。"
+     ]
+    },
+    {
+     "zh": "她妈妈让我点菜，我说没问题。",
+     "fr": "Sa mère m'a demandé de choisir les plats, j'ai dit que pas de souci.",
+     "mots": [
+      "她",
+      "妈妈",
+      "让",
+      "我",
+      "点菜",
+      "，",
+      "我",
+      "说",
+      "没问题",
+      "。"
+     ]
+    },
+    {
+     "zh": "菜单上有很多奇怪的名字。",
+     "fr": "Sur le menu, il y avait plein de noms bizarres.",
+     "mots": [
+      "菜单",
+      "上",
+      "有",
+      "很",
+      "多",
+      "奇怪",
+      "的",
+      "名字",
+      "。"
+     ]
+    },
+    {
+     "zh": "我看到“夫妻肺片”，觉得很特别。",
+     "fr": "Je tombe sur « tranches de poumon mari et femme » et je trouve ça très spécial.",
+     "mots": [
+      "我",
+      "看到",
+      "“",
+      "夫妻肺片",
+      "”",
+      "，",
+      "觉得",
+      "很",
+      "特别",
+      "。"
+     ]
+    },
+    {
+     "zh": "我问服务员：“这个菜是给夫妻吃的吗？”",
+     "fr": "Je demande au serveur : « Ce plat, c'est pour les couples mariés ? »",
+     "mots": [
+      "我",
+      "问",
+      "服务员",
+      "：",
+      "“",
+      "这个",
+      "菜",
+      "是",
+      "给",
+      "夫妻",
+      "吃的",
+      "吗",
+      "？",
+      "”"
+     ]
+    },
+    {
+     "zh": "服务员笑着说：“一个人也可以吃。”",
+     "fr": "Le serveur répond en riant : « On peut en manger même tout seul. »",
+     "mots": [
+      "服务员",
+      "笑",
+      "着",
+      "说",
+      "：",
+      "“",
+      "一个人",
+      "也",
+      "可以",
+      "吃",
+      "。",
+      "”"
+     ]
+    },
+    {
+     "zh": "接着我点了“麻婆豆腐”，她妈妈突然不笑了。",
+     "fr": "Ensuite je commande du « tofu de la grand-mère », et sa mère arrête de sourire d'un coup.",
+     "mots": [
+      "接着",
+      "我",
+      "点",
+      "了",
+      "“",
+      "麻婆豆腐",
+      "”",
+      "，",
+      "她",
+      "妈妈",
+      "突然",
+      "不",
+      "笑",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "我想解释，结果又说：“那再来一份老婆饼吧。”",
+     "fr": "Je veux me justifier, mais je rajoute : « Et une tarte “femme”, s'il vous plaît. »",
+     "mots": [
+      "我",
+      "想",
+      "解释",
+      "，",
+      "结果",
+      "又",
+      "说",
+      "：",
+      "“",
+      "那",
+      "再",
+      "来",
+      "一",
+      "份",
+      "老婆饼",
+      "吧",
+      "。",
+      "”"
+     ]
+    },
+    {
+     "zh": "全桌安静了，女朋友的脸也红了。",
+     "fr": "Toute la table se tait, et ma copine devient toute rouge.",
+     "mots": [
+      "全",
+      "桌",
+      "安静",
+      "了",
+      "，",
+      "女朋友",
+      "的",
+      "脸",
+      "也",
+      "红",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "她爸爸问我：“你已经有老婆了吗？”",
+     "fr": "Son père me demande : « Tu as déjà une femme, toi ? »",
+     "mots": [
+      "她",
+      "爸爸",
+      "问",
+      "我",
+      "：",
+      "“",
+      "你",
+      "已经",
+      "有",
+      "老婆",
+      "了",
+      "吗",
+      "？",
+      "”"
+     ]
+    },
+    {
+     "zh": "我用力摇头，说：“我只是想吃蛋糕！”",
+     "fr": "Je secoue la tête de toutes mes forces : « Je voulais juste manger un gâteau ! »",
+     "mots": [
+      "我",
+      "用力",
+      "摇头",
+      "，",
+      "说",
+      "：",
+      "“",
+      "我",
+      "只是",
+      "想",
+      "吃",
+      "蛋糕",
+      "！",
+      "”"
+     ]
+    },
+    {
+     "zh": "服务员又笑了，他说：“老婆饼里没有老婆。”",
+     "fr": "Le serveur rit de nouveau : « Dans la tarte “femme”, il n'y a pas de femme. »",
+     "mots": [
+      "服务员",
+      "又",
+      "笑",
+      "了",
+      "，",
+      "他",
+      "说",
+      "：",
+      "“",
+      "老婆饼",
+      "里",
+      "没有",
+      "老婆",
+      "。",
+      "”"
+     ]
+    },
+    {
+     "zh": "最后我们点了四个菜，大家吃得很开心。",
+     "fr": "Au final, on a commandé quatre plats et tout le monde s'est régalé.",
+     "mots": [
+      "最后",
+      "我们",
+      "点",
+      "了",
+      "四",
+      "个",
+      "菜",
+      "，",
+      "大家",
+      "吃",
+      "得很",
+      "开心",
+      "。"
+     ]
+    },
+    {
+     "zh": "只有我，回家以后还在想：这家店的菜名真危险。",
+     "fr": "Moi seul, en rentrant, je me dis encore : les noms de plats de ce resto sont vraiment dangereux.",
+     "mots": [
+      "只有",
+      "我",
+      "，",
+      "回家",
+      "以后",
+      "还",
+      "在",
+      "想",
+      "：",
+      "这",
+      "家",
+      "店",
+      "的",
+      "菜",
+      "名",
+      "真",
+      "危险",
+      "。"
+     ]
+    }
+   ],
+   "id": "texte-9"
+  },
+  {
+   "titre": "借东西大王",
+   "titreFr": "Le roi de l'emprunt",
+   "niveau": "HSK 4",
+   "phrases": [
+    {
+     "zh": "我的邻居老王最喜欢借东西。",
+     "fr": "Mon voisin Lao Wang adore emprunter des choses.",
+     "mots": [
+      "我",
+      "的",
+      "邻居",
+      "老",
+      "王",
+      "最",
+      "喜欢",
+      "借",
+      "东西",
+      "。"
+     ]
+    },
+    {
+     "zh": "他借东西从来不还。",
+     "fr": "Il ne rend jamais rien.",
+     "mots": [
+      "他",
+      "借",
+      "东西",
+      "从来不",
+      "还",
+      "。"
+     ]
+    },
+    {
+     "zh": "星期一早上，他来借我的盐。",
+     "fr": "Lundi matin, il est venu me demander du sel.",
+     "mots": [
+      "星期一",
+      "早上",
+      "，",
+      "他",
+      "来",
+      "借",
+      "我",
+      "的",
+      "盐",
+      "。"
+     ]
+    },
+    {
+     "zh": "中午，他又来借我的雨伞。",
+     "fr": "À midi, il est revenu pour mon parapluie.",
+     "mots": [
+      "中午",
+      "，",
+      "他",
+      "又",
+      "来",
+      "借",
+      "我",
+      "的",
+      "雨伞",
+      "。"
+     ]
+    },
+    {
+     "zh": "晚上，他连我的自行车也借走了。",
+     "fr": "Le soir, il a même emporté mon vélo.",
+     "mots": [
+      "晚上",
+      "，",
+      "他",
+      "连",
+      "我",
+      "的",
+      "自行车",
+      "也",
+      "借",
+      "走",
+      "了",
+      "。"
+     ]
+    },
+    {
+     "zh": "我笑着问他：“你什么时候还我？”",
+     "fr": "Je lui ai demandé en souriant : « Quand est-ce que tu me rends tout ça ? »",
+     "mots": [
+      "我",
+      "笑",
+      "着",
+      "问",
+      "他",
+      "：",
+      "“",
+      "你",
+      "什么时候",
+      "还",
+      "我",
+      "？",
+      "”"
+     ]
+    },
+    {
+     "zh": "他说：“别着急，下次一定还。”",
+     "fr": "Il m'a dit : « Ne t'inquiète pas, la prochaine fois, c'est promis. »",
+     "mots": [
+      "他",
+      "说",
+      "：",
+      "“",
+      "别",
+      "着急",
+      "，",
+      "下次",
+      "一定",
+      "还",
+      "。",
+      "”"
+     ]
+    },
+    {
+     "zh": "第二天早上，他又来敲门。",
+     "fr": "Le lendemain matin, il a encore frappé à ma porte.",
+     "mots": [
+      "第二天",
+      "早上",
+      "，",
+      "他",
+      "又",
+      "来",
+      "敲门",
+      "。"
+     ]
+    },
+    {
+     "zh": "这次他想借我的卡车。",
+     "fr": "Cette fois, il voulait emprunter mon camion.",
+     "mots": [
+      "这",
+      "次",
+      "他",
+      "想",
+      "借",
+      "我",
+      "的",
+      "卡车",
+      "。"
+     ]
+    },
+    {
+     "zh": "我问他：“那你的卡车呢？”",
+     "fr": "Je lui ai demandé : « Et ton camion, il est où ? »",
+     "mots": [
+      "我",
+      "问",
+      "他",
+      "：",
+      "“",
+      "那",
+      "你",
+      "的",
+      "卡车",
+      "呢",
+      "？",
+      "”"
+     ]
+    },
+    {
+     "zh": "他说：“我的卡车也借给别人了。”",
+     "fr": "Il m'a répondu : « Je l'ai aussi prêté à quelqu'un d'autre. »",
+     "mots": [
+      "他",
+      "说",
+      "：",
+      "“",
+      "我",
+      "的",
+      "卡车",
+      "也",
+      "借给",
+      "别人",
+      "了",
+      "。",
+      "”"
+     ]
+    },
+    {
+     "zh": "我问：“那你借卡车做什么？”",
+     "fr": "« Et tu veux faire quoi avec un camion ? »",
+     "mots": [
+      "我",
+      "问",
+      "：",
+      "“",
+      "那",
+      "你",
+      "借",
+      "卡车",
+      "做",
+      "什么",
+      "？",
+      "”"
+     ]
+    },
+    {
+     "zh": "他高兴地说：“我要把你的东西一次都还给你！”",
+     "fr": "Tout content, il a dit : « Je vais te rendre toutes tes affaires d'un seul coup ! »",
+     "mots": [
+      "他",
+      "高兴",
+      "地",
+      "说",
+      "：",
+      "“",
+      "我",
+      "要",
+      "把",
+      "你",
+      "的",
+      "东西",
+      "一次",
+      "都",
+      "还给",
+      "你",
+      "！",
+      "”"
+     ]
+    }
+   ],
+   "id": "texte-10"
   }
  ],
  "mots": {
-  "开心": {
-   "pinyin": "kai1 xin1",
-   "fr": "être content",
-   "hsk": 3
-  },
-  "慢慢": {
-   "pinyin": "man4 man4",
-   "fr": "lentement",
+  "，": {
+   "pinyin": "",
+   "fr": "",
    "hsk": 0
   },
-  "三": {
-   "pinyin": "San1",
-   "fr": "nom San",
+  "没": {
+   "pinyin": "mei2",
+   "fr": "ne pas",
+   "hsk": 0
+  },
+  "到": {
+   "pinyin": "dao4",
+   "fr": "arriver",
    "hsk": 1
   },
-  "它": {
-   "pinyin": "ta1",
-   "fr": "cela",
-   "hsk": 1
+  "远方": {
+   "pinyin": "yuan3 fang1",
+   "fr": "le lointain",
+   "hsk": 6
   },
   "很": {
    "pinyin": "hen3",
    "fr": "très",
    "hsk": 1
   },
-  "门": {
-   "pinyin": "Men2",
-   "fr": "nom de famille Men",
+  "夫妻肺片": {
+   "pinyin": "fu1 qi1 fei4 pian4",
+   "fr": "bœuf épicé du Sichuan",
+   "hsk": 0
+  },
+  "最": {
+   "pinyin": "zui4",
+   "fr": "le plus",
    "hsk": 2
   },
-  "以后": {
-   "pinyin": "yi3 hou4",
-   "fr": "après",
-   "hsk": 3
-  },
-  "：": {
-   "pinyin": "",
-   "fr": "",
+  "板": {
+   "pinyin": "ban3",
+   "fr": "planche",
    "hsk": 0
   },
-  "一": {
-   "pinyin": "yi1",
-   "fr": "un",
-   "hsk": 1
-  },
-  "回答": {
-   "pinyin": "hui2 da2",
-   "fr": "répondre",
-   "hsk": 3
-  },
-  "高兴": {
-   "pinyin": "gao1 xing4",
-   "fr": "content",
-   "hsk": 1
-  },
-  "问": {
-   "pinyin": "wen4",
-   "fr": "demander",
-   "hsk": 1
-  },
-  "还": {
-   "pinyin": "Huan2",
-   "fr": "nom de famille Huan",
-   "hsk": 1
-  },
-  "去": {
-   "pinyin": "qu4",
-   "fr": "aller",
-   "hsk": 1
-  },
-  "说": {
-   "pinyin": "shui4",
-   "fr": "persuader",
-   "hsk": 1
-  },
-  "敲门": {
-   "pinyin": "qiao1 men2",
-   "fr": "frapper à la porte",
+  "在后": {
+   "pinyin": "zai4 hou4",
+   "fr": "derrière",
    "hsk": 0
   },
-  "也": {
-   "pinyin": "Ye3",
-   "fr": "nom Ye",
+  "学校": {
+   "pinyin": "xue2 xiao4",
+   "fr": "école",
    "hsk": 1
   },
-  "我": {
-   "pinyin": "wo3",
-   "fr": "je",
-   "hsk": 1
-  },
-  "不知": {
-   "pinyin": "bu4 zhi1",
-   "fr": "ne pas savoir",
+  "慢慢": {
+   "pinyin": "man4 man4",
+   "fr": "lentement",
    "hsk": 0
   },
-  "帮": {
-   "pinyin": "bang1",
-   "fr": "aider (variante)",
+  "花钱": {
+   "pinyin": "hua1 qian2",
+   "fr": "dépenser",
+   "hsk": 0
+  },
+  "火车站": {
+   "pinyin": "huo3 che1 zhan4",
+   "fr": "gare",
+   "hsk": 0
+  },
+  "睡觉": {
+   "pinyin": "shui4 jiao4",
+   "fr": "aller se coucher",
+   "hsk": 1
+  },
+  "火车": {
+   "pinyin": "huo3 che1",
+   "fr": "train",
+   "hsk": 1
+  },
+  "次": {
+   "pinyin": "ci4",
+   "fr": "fois",
    "hsk": 2
   },
-  "晚安": {
-   "pinyin": "wan3 an1",
-   "fr": "bonne nuit",
-   "hsk": 4
-  },
-  "的": {
-   "pinyin": "de5",
-   "fr": "de",
-   "hsk": 1
-  },
-  "做": {
-   "pinyin": "zuo4",
-   "fr": "faire",
-   "hsk": 1
-  },
-  "回家": {
-   "pinyin": "hui2 jia1",
-   "fr": "rentrer",
-   "hsk": 0
-  },
-  "有鬼": {
-   "pinyin": "you3 gui3",
-   "fr": "louche",
-   "hsk": 0
-  },
-  "就": {
-   "pinyin": "jiu4",
-   "fr": "alors",
-   "hsk": 2
-  },
-  "妈妈": {
-   "pinyin": "ma1 ma5",
-   "fr": "maman",
-   "hsk": 1
-  },
-  "楼上": {
-   "pinyin": "lou2 shang4",
-   "fr": "à l'étage",
-   "hsk": 0
-  },
-  "可是": {
-   "pinyin": "ke3 shi4",
-   "fr": "mais",
-   "hsk": 3
-  },
-  "块": {
-   "pinyin": "kuai4",
-   "fr": "morceau",
-   "hsk": 1
-  },
-  "店": {
-   "pinyin": "dian4",
-   "fr": "auberge",
-   "hsk": 1
-  },
-  "奇怪": {
-   "pinyin": "qi2 guai4",
-   "fr": "étrange",
-   "hsk": 3
-  },
-  "不": {
-   "pinyin": "bu4",
-   "fr": "ne pas",
-   "hsk": 1
-  },
-  "为什么": {
-   "pinyin": "wei4 shen2 me5",
-   "fr": "pourquoi",
-   "hsk": 2
-  },
-  "着": {
-   "pinyin": "zhao1",
-   "fr": "toucher",
-   "hsk": 2
-  },
-  "道": {
-   "pinyin": "dao4",
-   "fr": "chemin",
-   "hsk": 4
-  },
-  "机器人": {
-   "pinyin": "ji1 qi4 ren2",
-   "fr": "robot",
+  "红": {
+   "pinyin": "Hong2",
+   "fr": "rouge",
    "hsk": 5
   },
-  "您": {
-   "pinyin": "nin2",
-   "fr": "vous (poli)",
-   "hsk": 1
-  },
-  "多": {
-   "pinyin": "duo1",
-   "fr": "beaucoup",
-   "hsk": 1
-  },
-  "月": {
-   "pinyin": "yue4",
-   "fr": "lune",
-   "hsk": 1
-  },
-  "但是": {
-   "pinyin": "dan4 shi4",
-   "fr": "mais",
-   "hsk": 2
-  },
-  "呢": {
-   "pinyin": "ne5",
-   "fr": "particule d'insistance",
-   "hsk": 1
-  },
-  "拿": {
-   "pinyin": "na2",
-   "fr": "prendre (variante)",
-   "hsk": 2
-  },
-  "电池": {
-   "pinyin": "dian4 chi2",
-   "fr": "pile",
-   "hsk": 5
-  },
-  "”": {
-   "pinyin": "",
-   "fr": "",
+  "一点": {
+   "pinyin": "yi1 dian3",
+   "fr": "un peu",
    "hsk": 0
   },
-  "当然": {
-   "pinyin": "dang1 ran2",
-   "fr": "bien sûr",
-   "hsk": 3
-  },
-  "点": {
-   "pinyin": "dian3",
-   "fr": "tapoter",
-   "hsk": 1
-  },
-  "看看": {
-   "pinyin": "kan4 kan5",
-   "fr": "regarder",
-   "hsk": 0
-  },
-  "是": {
-   "pinyin": "shi4",
-   "fr": "être",
-   "hsk": 1
-  },
-  "开始": {
-   "pinyin": "kai1 shi3",
-   "fr": "commencer",
-   "hsk": 2
-  },
-  "家": {
-   "pinyin": "jia1",
-   "fr": "variante de 傢",
+  "下午": {
+   "pinyin": "xia4 wu3",
+   "fr": "après-midi",
    "hsk": 1
   },
   "笑": {
@@ -701,24 +2621,284 @@
    "fr": "rire",
    "hsk": 2
   },
-  "小心": {
-   "pinyin": "xiao3 xin1",
-   "fr": "faire attention",
+  "更": {
+   "pinyin": "geng1",
+   "fr": "changer",
    "hsk": 3
   },
-  "地板": {
-   "pinyin": "di4 ban3",
-   "fr": "sol",
+  "从来不": {
+   "pinyin": "cong2 lai2 bu4",
+   "fr": "jamais",
    "hsk": 0
   },
-  "“": {
+  "快": {
+   "pinyin": "kuai4",
+   "fr": "rapide; vite",
+   "hsk": 2
+  },
+  "借给": {
+   "pinyin": "jie4 gei3",
+   "fr": "prêter à",
+   "hsk": 0
+  },
+  "旁边": {
+   "pinyin": "pang2 bian1",
+   "fr": "à côté",
+   "hsk": 2
+  },
+  "下雨": {
+   "pinyin": "xia4 yu3",
+   "fr": "pleuvoir",
+   "hsk": 1
+  },
+  "分开": {
+   "pinyin": "fen1 kai1",
+   "fr": "séparer",
+   "hsk": 3
+  },
+  "第二天": {
+   "pinyin": "di4 er4 tian1",
+   "fr": "le lendemain",
+   "hsk": 0
+  },
+  "开始": {
+   "pinyin": "kai1 shi3",
+   "fr": "commencer",
+   "hsk": 2
+  },
+  "？": {
    "pinyin": "",
    "fr": "",
    "hsk": 0
   },
+  "我": {
+   "pinyin": "wo3",
+   "fr": "je",
+   "hsk": 1
+  },
+  "小猫": {
+   "pinyin": "xiao3 mao1",
+   "fr": "chaton",
+   "hsk": 0
+  },
+  "饭店": {
+   "pinyin": "fan4 dian4",
+   "fr": "restaurant",
+   "hsk": 1
+  },
+  "穿": {
+   "pinyin": "chuan1",
+   "fr": "porter",
+   "hsk": 1
+  },
+  "上课": {
+   "pinyin": "shang4 ke4",
+   "fr": "aller en cours",
+   "hsk": 1
+  },
+  "快要": {
+   "pinyin": "kuai4 yao4",
+   "fr": "sur le point de",
+   "hsk": 2
+  },
+  "写完": {
+   "pinyin": "xie3 wan2",
+   "fr": "finir d'écrire",
+   "hsk": 0
+  },
+  "盒子": {
+   "pinyin": "he2 zi5",
+   "fr": "boîte",
+   "hsk": 4
+  },
+  "咪咪": {
+   "pinyin": "mi1 mi1",
+   "fr": "hautbois folklorique",
+   "hsk": 0
+  },
+  "个人": {
+   "pinyin": "ge4 ren2",
+   "fr": "individu",
+   "hsk": 5
+  },
+  "老婆饼": {
+   "pinyin": "lao3 po2 bing3",
+   "fr": "gâteau de l'épouse",
+   "hsk": 0
+  },
+  "机器人": {
+   "pinyin": "ji1 qi4 ren2",
+   "fr": "robot",
+   "hsk": 5
+  },
+  "走": {
+   "pinyin": "zou3",
+   "fr": "marcher",
+   "hsk": 2
+  },
+  "哭": {
+   "pinyin": "ku1",
+   "fr": "pleurer",
+   "hsk": 3
+  },
+  "杯": {
+   "pinyin": "bei1",
+   "fr": "verre",
+   "hsk": 0
+  },
+  "一家": {
+   "pinyin": "yi1 jia1",
+   "fr": "toute la famille",
+   "hsk": 0
+  },
+  "风": {
+   "pinyin": "feng1",
+   "fr": "vent",
+   "hsk": 3
+  },
+  "发烧": {
+   "pinyin": "fa1 shao1",
+   "fr": "avoir la fièvre",
+   "hsk": 3
+  },
+  "书包": {
+   "pinyin": "shu1 bao1",
+   "fr": "cartable",
+   "hsk": 2
+  },
+  "开玩笑": {
+   "pinyin": "kai1 wan2 xiao4",
+   "fr": "plaisanter",
+   "hsk": 4
+  },
+  "号码": {
+   "pinyin": "hao4 ma3",
+   "fr": "numéro",
+   "hsk": 3
+  },
   "下地": {
    "pinyin": "xia4 di4",
    "fr": "aller aux champs",
+   "hsk": 0
+  },
+  "的话": {
+   "pinyin": "de5 hua4",
+   "fr": "si (condition)",
+   "hsk": 3
+  },
+  "都": {
+   "pinyin": "Du1",
+   "fr": "nom de famille Du",
+   "hsk": 1
+  },
+  "这样": {
+   "pinyin": "zhe4 yang4",
+   "fr": "comme ça",
+   "hsk": 2
+  },
+  "开": {
+   "pinyin": "kai1",
+   "fr": "ouvrir",
+   "hsk": 1
+  },
+  "忘": {
+   "pinyin": "wang4",
+   "fr": "oublier",
+   "hsk": 2
+  },
+  "班": {
+   "pinyin": "Ban1",
+   "fr": "classe",
+   "hsk": 2
+  },
+  "一": {
+   "pinyin": "yi1",
+   "fr": "un",
+   "hsk": 1
+  },
+  "同学": {
+   "pinyin": "tong2 xue2",
+   "fr": "camarade de classe",
+   "hsk": 1
+  },
+  "回家": {
+   "pinyin": "hui2 jia1",
+   "fr": "rentrer",
+   "hsk": 0
+  },
+  "有点儿": {
+   "pinyin": "you3 dian3 r5",
+   "fr": "un peu",
+   "hsk": 0
+  },
+  "星期一": {
+   "pinyin": "Xing1 qi1 yi1",
+   "fr": "lundi",
+   "hsk": 0
+  },
+  "蛋糕": {
+   "pinyin": "dan4 gao1",
+   "fr": "gâteau",
+   "hsk": 3
+  },
+  "跑出": {
+   "pinyin": "pao3 chu1",
+   "fr": "sortir en courant",
+   "hsk": 0
+  },
+  "服务员": {
+   "pinyin": "fu2 wu4 yuan2",
+   "fr": "serveur",
+   "hsk": 0
+  },
+  "美": {
+   "pinyin": "Mei3",
+   "fr": "beau",
+   "hsk": 4
+  },
+  "等等": {
+   "pinyin": "deng3 deng3",
+   "fr": "etc.",
+   "hsk": 0
+  },
+  "衣服": {
+   "pinyin": "yi1 fu5",
+   "fr": "vêtements",
+   "hsk": 1
+  },
+  "说": {
+   "pinyin": "shui4",
+   "fr": "persuader",
+   "hsk": 1
+  },
+  "过来": {
+   "pinyin": "guo4 lai2",
+   "fr": "venir",
+   "hsk": 2
+  },
+  "打开": {
+   "pinyin": "da3 kai1",
+   "fr": "ouvrir",
+   "hsk": 2
+  },
+  "有一点": {
+   "pinyin": "you3 yi1 dian3",
+   "fr": "un peu",
+   "hsk": 0
+  },
+  "四川": {
+   "pinyin": "Si4 chuan1",
+   "fr": "Sichuan",
+   "hsk": 0
+  },
+  "没有": {
+   "pinyin": "mei2 you3",
+   "fr": "ne pas avoir",
+   "hsk": 0
+  },
+  "手里": {
+   "pinyin": "shou3 li3",
+   "fr": "dans la main",
    "hsk": 0
   },
   "明": {
@@ -726,154 +2906,94 @@
    "fr": "dynastie Ming",
    "hsk": 0
   },
-  "上楼": {
-   "pinyin": "shang4 lou2",
-   "fr": "monter à l'étage",
+  "点儿": {
+   "pinyin": "dian3 r5",
+   "fr": "un peu",
    "hsk": 0
-  },
-  "人": {
-   "pinyin": "ren2",
-   "fr": "personne",
-   "hsk": 1
-  },
-  "花钱": {
-   "pinyin": "hua1 qian2",
-   "fr": "dépenser",
-   "hsk": 0
-  },
-  "省钱": {
-   "pinyin": "sheng3 qian2",
-   "fr": "économiser",
-   "hsk": 0
-  },
-  "每天": {
-   "pinyin": "mei3 tian1",
-   "fr": "chaque jour",
-   "hsk": 0
-  },
-  "走": {
-   "pinyin": "zou3",
-   "fr": "marcher",
-   "hsk": 2
   },
   "花": {
    "pinyin": "Hua1",
    "fr": "nom de famille Hua",
    "hsk": 2
   },
-  "没有": {
-   "pinyin": "mei2 you3",
-   "fr": "ne pas avoir",
-   "hsk": 0
-  },
-  "工作": {
-   "pinyin": "gong1 zuo4",
-   "fr": "travailler",
-   "hsk": 1
-  },
-  "都": {
-   "pinyin": "Du1",
-   "fr": "nom de famille Du",
-   "hsk": 1
-  },
-  "小": {
-   "pinyin": "xiao3",
-   "fr": "petit",
-   "hsk": 1
-  },
-  "开": {
-   "pinyin": "kai1",
-   "fr": "ouvrir",
-   "hsk": 1
-  },
-  "便宜": {
-   "pinyin": "bian4 yi2",
-   "fr": "bon marché",
-   "hsk": 1
-  },
-  "跟": {
-   "pinyin": "gen1",
-   "fr": "talon",
-   "hsk": 2
-  },
-  "比": {
-   "pinyin": "Bi3",
-   "fr": "Belgique",
-   "hsk": 2
-  },
-  "什么": {
-   "pinyin": "shen2 me5",
-   "fr": "quoi",
-   "hsk": 1
-  },
-  "板": {
-   "pinyin": "ban3",
-   "fr": "planche",
-   "hsk": 0
-  },
-  "邻居": {
-   "pinyin": "lin2 ju1",
-   "fr": "voisin",
-   "hsk": 3
-  },
-  "现在": {
-   "pinyin": "xian4 zai4",
-   "fr": "maintenant",
-   "hsk": 1
-  },
-  "好": {
-   "pinyin": "hao3",
-   "fr": "bon",
-   "hsk": 1
-  },
-  "一个": {
-   "pinyin": "yi1 ge5",
-   "fr": "un",
-   "hsk": 0
-  },
-  "因为": {
-   "pinyin": "yin1 wei4",
-   "fr": "parce que",
-   "hsk": 2
-  },
-  "看": {
-   "pinyin": "kan1",
-   "fr": "garder",
-   "hsk": 1
-  },
-  "新": {
-   "pinyin": "Xin1",
-   "fr": "nouveau",
-   "hsk": 1
-  },
-  "他": {
-   "pinyin": "ta1",
-   "fr": "il",
-   "hsk": 1
-  },
-  "百": {
-   "pinyin": "Bai3",
-   "fr": "nom de famille Bai",
-   "hsk": 1
-  },
-  "轻轻": {
-   "pinyin": "qing1 qing1",
-   "fr": "doucement",
-   "hsk": 0
-  },
-  "十一": {
-   "pinyin": "Shi2 Yi1",
-   "fr": "fête nationale chinoise",
-   "hsk": 0
-  },
-  "！": {
+  "。": {
    "pinyin": "",
    "fr": "",
    "hsk": 0
   },
-  "心里": {
-   "pinyin": "xin1 li5",
-   "fr": "dans le cœur",
+  "道": {
+   "pinyin": "dao4",
+   "fr": "chemin",
+   "hsk": 4
+  },
+  "下面": {
+   "pinyin": "xia4 mian4",
+   "fr": "en dessous",
+   "hsk": 2
+  },
+  "好像": {
+   "pinyin": "hao3 xiang4",
+   "fr": "comme si",
+   "hsk": 3
+  },
+  "小时": {
+   "pinyin": "xiao3 shi2",
+   "fr": "heure",
+   "hsk": 1
+  },
+  "头": {
+   "pinyin": "tou2",
+   "fr": "tête",
+   "hsk": 2
+  },
+  "怎么": {
+   "pinyin": "zen3 me5",
+   "fr": "comment",
+   "hsk": 1
+  },
+  "猫": {
+   "pinyin": "mao1",
+   "fr": "chat",
+   "hsk": 1
+  },
+  "觉得": {
+   "pinyin": "jue2 de5",
+   "fr": "penser que",
+   "hsk": 1
+  },
+  "晚安": {
+   "pinyin": "wan3 an1",
+   "fr": "bonne nuit",
+   "hsk": 4
+  },
+  "吃": {
+   "pinyin": "chi1",
+   "fr": "manger",
+   "hsk": 1
+  },
+  "北京": {
+   "pinyin": "Bei3 jing1",
+   "fr": "Pékin",
+   "hsk": 0
+  },
+  "只": {
+   "pinyin": "zhi1",
+   "fr": "classificateur",
+   "hsk": 1
+  },
+  "东西": {
+   "pinyin": "dong1 xi1",
+   "fr": "choses",
+   "hsk": 1
+  },
+  "带": {
+   "pinyin": "dai4",
+   "fr": "bande",
+   "hsk": 3
+  },
+  "邻居": {
+   "pinyin": "lin2 ju1",
+   "fr": "voisin",
    "hsk": 3
   },
   "从来没有": {
@@ -881,99 +3001,299 @@
    "fr": "jamais",
    "hsk": 0
   },
-  "敲": {
-   "pinyin": "qiao1",
-   "fr": "frapper",
+  "大": {
+   "pinyin": "da4",
+   "fr": "grand",
+   "hsk": 1
+  },
+  "字": {
+   "pinyin": "zi4",
+   "fr": "caractère",
+   "hsk": 1
+  },
+  "放": {
+   "pinyin": "fang4",
+   "fr": "poser; mettre",
+   "hsk": 3
+  },
+  "真的": {
+   "pinyin": "zhen1 de5",
+   "fr": "vraiment",
+   "hsk": 0
+  },
+  "一下": {
+   "pinyin": "yi1 xia4",
+   "fr": "un peu",
+   "hsk": 1
+  },
+  "不知": {
+   "pinyin": "bu4 zhi1",
+   "fr": "ne pas savoir",
+   "hsk": 0
+  },
+  "着": {
+   "pinyin": "zhao1",
+   "fr": "toucher",
+   "hsk": 2
+  },
+  "着急": {
+   "pinyin": "zhao2 ji2",
+   "fr": "s'inquiéter",
+   "hsk": 3
+  },
+  "变黑": {
+   "pinyin": "bian4 hei1",
+   "fr": "noircir",
+   "hsk": 0
+  },
+  "问": {
+   "pinyin": "wen4",
+   "fr": "demander",
+   "hsk": 1
+  },
+  "现在": {
+   "pinyin": "xian4 zai4",
+   "fr": "maintenant",
+   "hsk": 1
+  },
+  "美的": {
+   "pinyin": "Mei3 di2",
+   "fr": "Midea",
+   "hsk": 0
+  },
+  "自行车": {
+   "pinyin": "zi4 xing2 che1",
+   "fr": "vélo",
+   "hsk": 3
+  },
+  "一起": {
+   "pinyin": "yi1 qi3",
+   "fr": "ensemble",
+   "hsk": 2
+  },
+  "伞": {
+   "pinyin": "san3",
+   "fr": "parapluie",
+   "hsk": 3
+  },
+  "一些": {
+   "pinyin": "yi1 xie1",
+   "fr": "quelques",
+   "hsk": 1
+  },
+  "几个": {
+   "pinyin": "ji3 ge5",
+   "fr": "quelques",
+   "hsk": 0
+  },
+  "椅子": {
+   "pinyin": "yi3 zi5",
+   "fr": "chaise",
+   "hsk": 1
+  },
+  "碰": {
+   "pinyin": "peng4",
+   "fr": "toucher",
+   "hsk": 5
+  },
+  "生日": {
+   "pinyin": "sheng1 ri4",
+   "fr": "anniversaire",
+   "hsk": 2
+  },
+  "用力": {
+   "pinyin": "yong4 li4",
+   "fr": "faire un effort",
+   "hsk": 5
+  },
+  "有": {
+   "pinyin": "you3",
+   "fr": "avoir",
+   "hsk": 1
+  },
+  "上": {
+   "pinyin": "shang3",
+   "fr": "monter",
+   "hsk": 1
+  },
+  "不动": {
+   "pinyin": "bu4 dong4",
+   "fr": "immobile",
+   "hsk": 0
+  },
+  "小": {
+   "pinyin": "xiao3",
+   "fr": "petit",
+   "hsk": 1
+  },
+  "卡车": {
+   "pinyin": "ka3 che1",
+   "fr": "camion",
+   "hsk": 0
+  },
+  "她": {
+   "pinyin": "ta1",
+   "fr": "elle",
+   "hsk": 1
+  },
+  "跳": {
+   "pinyin": "tiao4",
+   "fr": "sauter",
+   "hsk": 3
+  },
+  "什么": {
+   "pinyin": "shen2 me5",
+   "fr": "quoi",
+   "hsk": 1
+  },
+  "漂亮": {
+   "pinyin": "piao4 liang5",
+   "fr": "beau",
+   "hsk": 1
+  },
+  "百": {
+   "pinyin": "Bai3",
+   "fr": "nom de famille Bai",
+   "hsk": 1
+  },
+  "把": {
+   "pinyin": "ba3",
+   "fr": "saisir; tenir",
+   "hsk": 3
+  },
+  "存": {
+   "pinyin": "cun2",
+   "fr": "exister",
    "hsk": 4
   },
-  "我们": {
-   "pinyin": "wo3 men5",
-   "fr": "nous",
+  "给": {
+   "pinyin": "gei3",
+   "fr": "donner",
    "hsk": 1
   },
-  "非常": {
-   "pinyin": "fei1 chang2",
-   "fr": "très",
+  "睡": {
+   "pinyin": "shui4",
+   "fr": "dormir",
    "hsk": 1
   },
-  "。": {
+  "！": {
    "pinyin": "",
    "fr": "",
    "hsk": 0
   },
-  "晚上": {
-   "pinyin": "wan3 shang5",
-   "fr": "le soir",
+  "这时": {
+   "pinyin": "zhe4 shi2",
+   "fr": "à ce moment",
+   "hsk": 0
+  },
+  "今天": {
+   "pinyin": "jin1 tian1",
+   "fr": "aujourd'hui",
    "hsk": 1
   },
-  "来": {
-   "pinyin": "lai2",
-   "fr": "venir",
-   "hsk": 1
+  "不见了": {
+   "pinyin": "bu4 jian4 le5",
+   "fr": "disparu",
+   "hsk": 0
+  },
+  "礼物": {
+   "pinyin": "li3 wu4",
+   "fr": "cadeau",
+   "hsk": 3
+  },
+  "应该": {
+   "pinyin": "ying1 gai1",
+   "fr": "devoir; falloir",
+   "hsk": 3
   },
   "那": {
    "pinyin": "Na1",
    "fr": "nom de famille Na",
    "hsk": 1
   },
-  "？": {
+  "事": {
+   "pinyin": "shi4",
+   "fr": "chose",
+   "hsk": 1
+  },
+  "跑": {
+   "pinyin": "pao2",
+   "fr": "courir",
+   "hsk": 2
+  },
+  "太": {
+   "pinyin": "tai4",
+   "fr": "trop",
+   "hsk": 1
+  },
+  "它": {
+   "pinyin": "ta1",
+   "fr": "cela",
+   "hsk": 1
+  },
+  "看到": {
+   "pinyin": "kan4 dao4",
+   "fr": "voir",
+   "hsk": 0
+  },
+  "然后": {
+   "pinyin": "ran2 hou4",
+   "fr": "ensuite",
+   "hsk": 3
+  },
+  "点菜": {
+   "pinyin": "dian3 cai4",
+   "fr": "commander",
+   "hsk": 0
+  },
+  "面": {
+   "pinyin": "mian4",
+   "fr": "visage",
+   "hsk": 2
+  },
+  "送礼": {
+   "pinyin": "song4 li3",
+   "fr": "offrir un cadeau",
+   "hsk": 0
+  },
+  "做": {
+   "pinyin": "zuo4",
+   "fr": "faire",
+   "hsk": 1
+  },
+  "“": {
    "pinyin": "",
    "fr": "",
    "hsk": 0
   },
-  "钱": {
-   "pinyin": "Qian2",
-   "fr": "nom de famille Qian",
+  "说话": {
+   "pinyin": "shuo1 hua4",
+   "fr": "parler",
    "hsk": 1
   },
-  "马上": {
-   "pinyin": "ma3 shang4",
-   "fr": "tout de suite",
+  "回头": {
+   "pinyin": "hui2 tou2",
+   "fr": "se retourner",
+   "hsk": 6
+  },
+  "相信": {
+   "pinyin": "xiang1 xin4",
+   "fr": "croire",
    "hsk": 3
   },
-  "住": {
-   "pinyin": "zhu4",
-   "fr": "habiter",
+  "三": {
+   "pinyin": "San1",
+   "fr": "nom San",
    "hsk": 1
   },
-  "里": {
-   "pinyin": "li3",
-   "fr": "intérieur",
-   "hsk": 1
-  },
-  "终于": {
-   "pinyin": "zhong1 yu2",
-   "fr": "enfin",
+  "可是": {
+   "pinyin": "ke3 shi4",
+   "fr": "mais",
    "hsk": 3
   },
-  "地": {
-   "pinyin": "de5",
-   "fr": "suffixe adverbial",
-   "hsk": 2
-  },
-  "小声": {
-   "pinyin": "xiao3 sheng1",
-   "fr": "à voix basse",
-   "hsk": 0
-  },
-  "省": {
-   "pinyin": "sheng3",
-   "fr": "économiser",
-   "hsk": 4
-  },
-  "害怕": {
-   "pinyin": "hai4 pa4",
-   "fr": "avoir peur",
-   "hsk": 3
-  },
-  "昨天": {
-   "pinyin": "zuo2 tian1",
-   "fr": "hier",
-   "hsk": 1
-  },
-  "下": {
-   "pinyin": "xia4",
-   "fr": "en bas",
+  "老师": {
+   "pinyin": "lao3 shi1",
+   "fr": "professeur",
    "hsk": 1
   },
   "买": {
@@ -981,9 +3301,744 @@
    "fr": "acheter",
    "hsk": 1
   },
+  "特别": {
+   "pinyin": "te4 bie2",
+   "fr": "spécial",
+   "hsk": 3
+  },
+  "们": {
+   "pinyin": "men5",
+   "fr": "pluriel",
+   "hsk": 1
+  },
+  "家人": {
+   "pinyin": "jia1 ren2",
+   "fr": "membre de la famille",
+   "hsk": 1
+  },
+  "真": {
+   "pinyin": "zhen1",
+   "fr": "vraiment",
+   "hsk": 1
+  },
+  "十五": {
+   "pinyin": "shi2 wu3",
+   "fr": "quinze",
+   "hsk": 0
+  },
+  "盐": {
+   "pinyin": "yan2",
+   "fr": "sel",
+   "hsk": 4
+  },
+  "但是": {
+   "pinyin": "dan4 shi4",
+   "fr": "mais",
+   "hsk": 2
+  },
+  "省": {
+   "pinyin": "sheng3",
+   "fr": "économiser",
+   "hsk": 4
+  },
+  "小心": {
+   "pinyin": "xiao3 xin1",
+   "fr": "faire attention",
+   "hsk": 3
+  },
+  "两": {
+   "pinyin": "liang3",
+   "fr": "deux",
+   "hsk": 1
+  },
+  "存在": {
+   "pinyin": "cun2 zai4",
+   "fr": "exister",
+   "hsk": 5
+  },
+  "低下": {
+   "pinyin": "di1 xia4",
+   "fr": "inférieur",
+   "hsk": 0
+  },
+  "才": {
+   "pinyin": "cai2",
+   "fr": "talent",
+   "hsk": 3
+  },
+  "喜欢": {
+   "pinyin": "xi3 huan5",
+   "fr": "aimer",
+   "hsk": 1
+  },
+  "里面": {
+   "pinyin": "li3 mian4",
+   "fr": "à l'intérieur",
+   "hsk": 2
+  },
+  "一定": {
+   "pinyin": "yi1 ding4",
+   "fr": "certainement",
+   "hsk": 3
+  },
+  "床": {
+   "pinyin": "chuang2",
+   "fr": "lit",
+   "hsk": 2
+  },
+  "水": {
+   "pinyin": "Shui3",
+   "fr": "eau",
+   "hsk": 1
+  },
+  "菜单": {
+   "pinyin": "cai4 dan1",
+   "fr": "menu",
+   "hsk": 3
+  },
+  "物": {
+   "pinyin": "wu4",
+   "fr": "chose",
+   "hsk": 0
+  },
+  "能": {
+   "pinyin": "Neng2",
+   "fr": "nom de famille Neng",
+   "hsk": 1
+  },
+  "脸": {
+   "pinyin": "lian3",
+   "fr": "visage",
+   "hsk": 3
+  },
+  "跟": {
+   "pinyin": "gen1",
+   "fr": "talon",
+   "hsk": 2
+  },
+  "当然": {
+   "pinyin": "dang1 ran2",
+   "fr": "bien sûr",
+   "hsk": 3
+  },
+  "他们": {
+   "pinyin": "ta1 men5",
+   "fr": "ils",
+   "hsk": 1
+  },
+  "明白": {
+   "pinyin": "ming2 bai5",
+   "fr": "clair ; comprendre",
+   "hsk": 3
+  },
+  "名": {
+   "pinyin": "ming2",
+   "fr": "nom",
+   "hsk": 2
+  },
+  "轻轻": {
+   "pinyin": "qing1 qing1",
+   "fr": "doucement",
+   "hsk": 0
+  },
+  "结果": {
+   "pinyin": "jie1 guo3",
+   "fr": "résultat",
+   "hsk": 4
+  },
+  "解释": {
+   "pinyin": "jie3 shi4",
+   "fr": "expliquer",
+   "hsk": 4
+  },
+  "比": {
+   "pinyin": "Bi3",
+   "fr": "Belgique",
+   "hsk": 2
+  },
+  "妈妈": {
+   "pinyin": "ma1 ma5",
+   "fr": "maman",
+   "hsk": 1
+  },
+  "躺": {
+   "pinyin": "tang3",
+   "fr": "s'allonger",
+   "hsk": 4
+  },
+  "消息": {
+   "pinyin": "xiao1 xi5",
+   "fr": "nouvelle",
+   "hsk": 4
+  },
+  "敲": {
+   "pinyin": "qiao1",
+   "fr": "frapper",
+   "hsk": 4
+  },
+  "时候": {
+   "pinyin": "shi2 hou5",
+   "fr": "moment",
+   "hsk": 1
+  },
+  "是": {
+   "pinyin": "shi4",
+   "fr": "être",
+   "hsk": 1
+  },
+  "别": {
+   "pinyin": "Bie2",
+   "fr": "Bie (nom)",
+   "hsk": 2
+  },
+  "没问题": {
+   "pinyin": "mei2 wen4 ti2",
+   "fr": "pas de problème",
+   "hsk": 0
+  },
+  "还": {
+   "pinyin": "Huan2",
+   "fr": "nom de famille Huan",
+   "hsk": 1
+  },
+  "伞下": {
+   "pinyin": "san3 xia4",
+   "fr": "sous l'égide de",
+   "hsk": 0
+  },
+  "回": {
+   "pinyin": "Hui2",
+   "fr": "ethnie hui",
+   "hsk": 1
+  },
+  "马上": {
+   "pinyin": "ma3 shang4",
+   "fr": "tout de suite",
+   "hsk": 3
+  },
+  "月": {
+   "pinyin": "yue4",
+   "fr": "lune",
+   "hsk": 1
+  },
+  "别人": {
+   "pinyin": "bie2 ren5",
+   "fr": "les autres",
+   "hsk": 3
+  },
+  "听得懂": {
+   "pinyin": "ting1 de5 dong3",
+   "fr": "comprendre en écoutant",
+   "hsk": 0
+  },
+  "：": {
+   "pinyin": "",
+   "fr": "",
+   "hsk": 0
+  },
+  "住": {
+   "pinyin": "zhu4",
+   "fr": "habiter",
+   "hsk": 1
+  },
+  "讲": {
+   "pinyin": "jiang3",
+   "fr": "parler; dire",
+   "hsk": 3
+  },
+  "门": {
+   "pinyin": "Men2",
+   "fr": "nom de famille Men",
+   "hsk": 2
+  },
+  "发": {
+   "pinyin": "fa1",
+   "fr": "envoyer",
+   "hsk": 3
+  },
+  "没关系": {
+   "pinyin": "mei2 guan1 xi5",
+   "fr": "pas grave",
+   "hsk": 1
+  },
+  "休息": {
+   "pinyin": "xiu1 xi5",
+   "fr": "se reposer",
+   "hsk": 1
+  },
+  "为了": {
+   "pinyin": "wei4 le5",
+   "fr": "pour",
+   "hsk": 3
+  },
+  "从": {
+   "pinyin": "cong2",
+   "fr": "depuis",
+   "hsk": 2
+  },
+  "家": {
+   "pinyin": "jia1",
+   "fr": "variante de 傢",
+   "hsk": 1
+  },
+  "车票": {
+   "pinyin": "che1 piao4",
+   "fr": "billet de transport",
+   "hsk": 0
+  },
+  "看": {
+   "pinyin": "kan1",
+   "fr": "garder",
+   "hsk": 1
+  },
+  "地": {
+   "pinyin": "de5",
+   "fr": "suffixe adverbial",
+   "hsk": 2
+  },
+  "不好意思": {
+   "pinyin": "bu4 hao3 yi4 si5",
+   "fr": "désolé",
+   "hsk": 2
+  },
+  "了": {
+   "pinyin": "le5",
+   "fr": "marque du passé",
+   "hsk": 1
+  },
+  "看看": {
+   "pinyin": "kan4 kan5",
+   "fr": "regarder",
+   "hsk": 0
+  },
+  "作业": {
+   "pinyin": "zuo4 ye4",
+   "fr": "devoirs",
+   "hsk": 3
+  },
+  "危险": {
+   "pinyin": "wei1 xian3",
+   "fr": "danger",
+   "hsk": 4
+  },
+  "吃的": {
+   "pinyin": "chi1 de5",
+   "fr": "nourriture",
+   "hsk": 0
+  },
+  "只有": {
+   "pinyin": "zhi3 you3",
+   "fr": "n'avoir que",
+   "hsk": 3
+  },
+  "工作": {
+   "pinyin": "gong1 zuo4",
+   "fr": "travailler",
+   "hsk": 1
+  },
+  "女朋友": {
+   "pinyin": "nu:3 peng2 you5",
+   "fr": "petite amie",
+   "hsk": 1
+  },
+  "这个": {
+   "pinyin": "zhe4 ge5",
+   "fr": "ceci",
+   "hsk": 1
+  },
+  "为什么": {
+   "pinyin": "wei4 shen2 me5",
+   "fr": "pourquoi",
+   "hsk": 2
+  },
+  "在": {
+   "pinyin": "zai4",
+   "fr": "être à",
+   "hsk": 1
+  },
+  "一次": {
+   "pinyin": "yi1 ci4",
+   "fr": "une fois",
+   "hsk": 0
+  },
+  "不": {
+   "pinyin": "bu4",
+   "fr": "ne pas",
+   "hsk": 1
+  },
+  "黑": {
+   "pinyin": "Hei1",
+   "fr": "Heilongjiang (abrév.)",
+   "hsk": 5
+  },
+  "便宜": {
+   "pinyin": "bian4 yi2",
+   "fr": "bon marché",
+   "hsk": 1
+  },
+  "也": {
+   "pinyin": "Ye3",
+   "fr": "nom Ye",
+   "hsk": 1
+  },
+  "高兴": {
+   "pinyin": "gao1 xing4",
+   "fr": "content",
+   "hsk": 1
+  },
+  "生气": {
+   "pinyin": "sheng1 qi4",
+   "fr": "se fâcher",
+   "hsk": 3
+  },
+  "家的": {
+   "pinyin": "jia1 de5",
+   "fr": "épouse (autrefois)",
+   "hsk": 0
+  },
+  "下次": {
+   "pinyin": "xia4 ci4",
+   "fr": "prochaine fois",
+   "hsk": 0
+  },
+  "菜": {
+   "pinyin": "cai4",
+   "fr": "légume",
+   "hsk": 1
+  },
+  "同班": {
+   "pinyin": "tong2 ban1",
+   "fr": "dans la même classe",
+   "hsk": 0
+  },
+  "”": {
+   "pinyin": "",
+   "fr": "",
+   "hsk": 0
+  },
+  "就": {
+   "pinyin": "jiu4",
+   "fr": "alors",
+   "hsk": 2
+  },
+  "电脑": {
+   "pinyin": "dian4 nao3",
+   "fr": "ordinateur",
+   "hsk": 1
+  },
+  "还有": {
+   "pinyin": "hai2 you3",
+   "fr": "de plus",
+   "hsk": 0
+  },
+  "水果": {
+   "pinyin": "shui3 guo3",
+   "fr": "fruit",
+   "hsk": 1
+  },
+  "去": {
+   "pinyin": "qu4",
+   "fr": "aller",
+   "hsk": 1
+  },
+  "文章": {
+   "pinyin": "wen2 zhang1",
+   "fr": "article; texte",
+   "hsk": 4
+  },
+  "早就": {
+   "pinyin": "zao3 jiu4",
+   "fr": "déjà depuis longtemps",
+   "hsk": 0
+  },
+  "病": {
+   "pinyin": "bing4",
+   "fr": "maladie",
+   "hsk": 1
+  },
+  "来得及": {
+   "pinyin": "lai2 de5 ji2",
+   "fr": "avoir le temps",
+   "hsk": 4
+  },
+  "每天": {
+   "pinyin": "mei3 tian1",
+   "fr": "chaque jour",
+   "hsk": 0
+  },
+  "用": {
+   "pinyin": "yong4",
+   "fr": "utiliser",
+   "hsk": 3
+  },
+  "件": {
+   "pinyin": "jian4",
+   "fr": "pièce",
+   "hsk": 1
+  },
+  "小声": {
+   "pinyin": "xiao3 sheng1",
+   "fr": "à voix basse",
+   "hsk": 0
+  },
+  "发生": {
+   "pinyin": "fa1 sheng1",
+   "fr": "se produire",
+   "hsk": 3
+  },
+  "外套": {
+   "pinyin": "wai4 tao4",
+   "fr": "manteau",
+   "hsk": 4
+  },
+  "开心": {
+   "pinyin": "kai1 xin1",
+   "fr": "être content",
+   "hsk": 3
+  },
+  "远": {
+   "pinyin": "yuan3",
+   "fr": "loin",
+   "hsk": 2
+  },
+  "朋友": {
+   "pinyin": "peng2 you5",
+   "fr": "ami",
+   "hsk": 1
+  },
+  "的": {
+   "pinyin": "de5",
+   "fr": "de",
+   "hsk": 1
+  },
+  "最后": {
+   "pinyin": "zui4 hou4",
+   "fr": "dernier",
+   "hsk": 3
+  },
+  "习惯": {
+   "pinyin": "xi2 guan4",
+   "fr": "habitude",
+   "hsk": 3
+  },
+  "人": {
+   "pinyin": "ren2",
+   "fr": "personne",
+   "hsk": 1
+  },
+  "拿走": {
+   "pinyin": "na2 zou3",
+   "fr": "emporter",
+   "hsk": 0
+  },
+  "省钱": {
+   "pinyin": "sheng3 qian2",
+   "fr": "économiser",
+   "hsk": 0
+  },
+  "吗": {
+   "pinyin": "ma2",
+   "fr": "particule interrogative",
+   "hsk": 1
+  },
+  "李": {
+   "pinyin": "Li3",
+   "fr": "Li (nom de famille)",
+   "hsk": 0
+  },
+  "坐": {
+   "pinyin": "Zuo4",
+   "fr": "nom de famille Zuo",
+   "hsk": 1
+  },
+  "回来": {
+   "pinyin": "hui2 lai5",
+   "fr": "revenir",
+   "hsk": 2
+  },
+  "多少": {
+   "pinyin": "duo1 shao3",
+   "fr": "combien",
+   "hsk": 1
+  },
+  "以后": {
+   "pinyin": "yi3 hou4",
+   "fr": "après",
+   "hsk": 3
+  },
+  "哥哥": {
+   "pinyin": "ge1 ge5",
+   "fr": "grand frère",
+   "hsk": 1
+  },
+  "头发": {
+   "pinyin": "tou2 fa5",
+   "fr": "cheveux",
+   "hsk": 3
+  },
+  "钱": {
+   "pinyin": "Qian2",
+   "fr": "nom de famille Qian",
+   "hsk": 1
+  },
+  "爸爸": {
+   "pinyin": "ba4 ba5",
+   "fr": "papa",
+   "hsk": 1
+  },
+  "叫": {
+   "pinyin": "jiao4",
+   "fr": "crier",
+   "hsk": 1
+  },
+  "关机": {
+   "pinyin": "guan1 ji1",
+   "fr": "éteindre",
+   "hsk": 3
+  },
+  "安静": {
+   "pinyin": "an1 jing4",
+   "fr": "calme",
+   "hsk": 3
+  },
+  "可以": {
+   "pinyin": "ke3 yi3",
+   "fr": "pouvoir",
+   "hsk": 1
+  },
+  "好": {
+   "pinyin": "hao3",
+   "fr": "bon",
+   "hsk": 1
+  },
+  "对不起": {
+   "pinyin": "dui4 bu5 qi3",
+   "fr": "pardon; désolé",
+   "hsk": 1
+  },
+  "电池": {
+   "pinyin": "dian4 chi2",
+   "fr": "pile",
+   "hsk": 5
+  },
+  "借": {
+   "pinyin": "jie4",
+   "fr": "emprunter",
+   "hsk": 3
+  },
+  "商店": {
+   "pinyin": "shang1 dian4",
+   "fr": "magasin",
+   "hsk": 1
+  },
+  "工作人员": {
+   "pinyin": "gong1 zuo4 ren2 yuan2",
+   "fr": "membre du personnel",
+   "hsk": 0
+  },
+  "腿": {
+   "pinyin": "tui3",
+   "fr": "jambe",
+   "hsk": 3
+  },
+  "位": {
+   "pinyin": "wei4",
+   "fr": "place",
+   "hsk": 2
+  },
+  "害怕": {
+   "pinyin": "hai4 pa4",
+   "fr": "avoir peur",
+   "hsk": 3
+  },
+  "还好": {
+   "pinyin": "hai2 hao3",
+   "fr": "pas mal",
+   "hsk": 0
+  },
+  "是不是": {
+   "pinyin": "shi4 bu5 shi4",
+   "fr": "est-ce que",
+   "hsk": 0
+  },
+  "手": {
+   "pinyin": "shou3",
+   "fr": "main",
+   "hsk": 2
+  },
+  "站": {
+   "pinyin": "zhan4",
+   "fr": "station",
+   "hsk": 2
+  },
+  "明天": {
+   "pinyin": "ming2 tian1",
+   "fr": "demain",
+   "hsk": 1
+  },
+  "不要": {
+   "pinyin": "bu4 yao4",
+   "fr": "ne pas",
+   "hsk": 1
+  },
+  "点": {
+   "pinyin": "dian3",
+   "fr": "tapoter",
+   "hsk": 1
+  },
+  "已经": {
+   "pinyin": "yi3 jing1",
+   "fr": "déjà",
+   "hsk": 2
+  },
+  "不想": {
+   "pinyin": "bu4 xiang3",
+   "fr": "ne pas vouloir",
+   "hsk": 0
+  },
+  "分钟": {
+   "pinyin": "fen1 zhong1",
+   "fr": "minute",
+   "hsk": 1
+  },
+  "想": {
+   "pinyin": "xiang3",
+   "fr": "penser",
+   "hsk": 1
+  },
+  "敲门": {
+   "pinyin": "qiao1 men2",
+   "fr": "frapper à la porte",
+   "hsk": 0
+  },
+  "他": {
+   "pinyin": "ta1",
+   "fr": "il",
+   "hsk": 1
+  },
   "你": {
    "pinyin": "ni3",
    "fr": "tu",
+   "hsk": 1
+  },
+  "候": {
+   "pinyin": "hou4",
+   "fr": "attendre",
+   "hsk": 0
+  },
+  "刚": {
+   "pinyin": "gang1",
+   "fr": "ferme",
+   "hsk": 3
+  },
+  "每次": {
+   "pinyin": "mei3 ci4",
+   "fr": "chaque fois",
+   "hsk": 0
+  },
+  "雨": {
+   "pinyin": "yu3",
+   "fr": "pluie",
    "hsk": 1
   },
   "吧": {
@@ -991,60 +4046,515 @@
    "fr": "particule de suggestion",
    "hsk": 1
   },
-  "吗": {
-   "pinyin": "ma2",
-   "fr": "particule interrogative",
-   "hsk": 1
+  "只是": {
+   "pinyin": "zhi3 shi4",
+   "fr": "seulement",
+   "hsk": 3
   },
-  "，": {
-   "pinyin": "",
-   "fr": "",
+  "地板": {
+   "pinyin": "di4 ban3",
+   "fr": "sol",
    "hsk": 0
   },
-  "位": {
-   "pinyin": "wei4",
-   "fr": "place",
+  "多": {
+   "pinyin": "duo1",
+   "fr": "beaucoup",
+   "hsk": 1
+  },
+  "摇头": {
+   "pinyin": "yao2 tou2",
+   "fr": "secouer la tête",
+   "hsk": 0
+  },
+  "指": {
+   "pinyin": "zhi3",
+   "fr": "doigt",
+   "hsk": 4
+  },
+  "十一": {
+   "pinyin": "Shi2 Yi1",
+   "fr": "fête nationale chinoise",
+   "hsk": 0
+  },
+  "突然": {
+   "pinyin": "tu1 ran2",
+   "fr": "soudain",
+   "hsk": 3
+  },
+  "我等": {
+   "pinyin": "wo3 deng3",
+   "fr": "nous",
+   "hsk": 0
+  },
+  "一声": {
+   "pinyin": "yi1 sheng1",
+   "fr": "un son",
+   "hsk": 0
+  },
+  "车": {
+   "pinyin": "Che1",
+   "fr": "voiture",
+   "hsk": 1
+  },
+  "桌子": {
+   "pinyin": "zhuo1 zi5",
+   "fr": "table",
+   "hsk": 1
+  },
+  "份": {
+   "pinyin": "fen4",
+   "fr": "exemplaire",
+   "hsk": 4
+  },
+  "箱子": {
+   "pinyin": "xiang1 zi5",
+   "fr": "valise",
+   "hsk": 3
+  },
+  "雨伞": {
+   "pinyin": "yu3 san3",
+   "fr": "parapluie",
+   "hsk": 0
+  },
+  "等": {
+   "pinyin": "deng3",
+   "fr": "attendre",
    "hsk": 2
   },
-  "这": {
-   "pinyin": "zhe4",
-   "fr": "ceci",
+  "还给": {
+   "pinyin": "huan2 gei3",
+   "fr": "rendre",
+   "hsk": 0
+  },
+  "难受": {
+   "pinyin": "nan2 shou4",
+   "fr": "se sentir mal",
+   "hsk": 4
+  },
+  "懂": {
+   "pinyin": "dong3",
+   "fr": "comprendre",
+   "hsk": 2
+  },
+  "中午": {
+   "pinyin": "zhong1 wu3",
+   "fr": "midi",
    "hsk": 1
   },
-  "是不是": {
-   "pinyin": "shi4 bu5 shi4",
-   "fr": "est-ce que",
+  "听": {
+   "pinyin": "yin3",
+   "fr": "sourire",
+   "hsk": 1
+  },
+  "时间": {
+   "pinyin": "shi2 jian1",
+   "fr": "temps",
+   "hsk": 1
+  },
+  "一边": {
+   "pinyin": "yi1 bian1",
+   "fr": "un côté",
+   "hsk": 3
+  },
+  "妹妹": {
+   "pinyin": "mei4 mei5",
+   "fr": "petite sœur",
+   "hsk": 1
+  },
+  "又": {
+   "pinyin": "you4",
+   "fr": "encore",
+   "hsk": 3
+  },
+  "桌": {
+   "pinyin": "zhuo1",
+   "fr": "table",
    "hsk": 0
+  },
+  "一个": {
+   "pinyin": "yi1 ge5",
+   "fr": "un",
+   "hsk": 0
+  },
+  "我们": {
+   "pinyin": "wo3 men5",
+   "fr": "nous",
+   "hsk": 1
+  },
+  "昨天": {
+   "pinyin": "zuo2 tian1",
+   "fr": "hier",
+   "hsk": 1
+  },
+  "老": {
+   "pinyin": "lao3",
+   "fr": "vieux",
+   "hsk": 3
+  },
+  "吃饭": {
+   "pinyin": "chi1 fan4",
+   "fr": "prendre un repas",
+   "hsk": 0
+  },
+  "八": {
+   "pinyin": "ba1",
+   "fr": "huit",
+   "hsk": 1
+  },
+  "久": {
+   "pinyin": "jiu3",
+   "fr": "longtemps",
+   "hsk": 3
+  },
+  "聪明": {
+   "pinyin": "cong1 ming5",
+   "fr": "intelligent",
+   "hsk": 3
+  },
+  "手表": {
+   "pinyin": "shou3 biao3",
+   "fr": "montre",
+   "hsk": 2
+  },
+  "呢": {
+   "pinyin": "ne5",
+   "fr": "particule d'insistance",
+   "hsk": 1
+  },
+  "个": {
+   "pinyin": "ge3",
+   "fr": "unité",
+   "hsk": 1
+  },
+  "夫妻": {
+   "pinyin": "fu1 qi1",
+   "fr": "mari et femme",
+   "hsk": 3
+  },
+  "大家": {
+   "pinyin": "da4 jia1",
+   "fr": "tout le monde",
+   "hsk": 1
   },
   "那天": {
    "pinyin": "na4 tian1",
    "fr": "ce jour-là",
    "hsk": 0
   },
-  "在": {
-   "pinyin": "zai4",
-   "fr": "être à",
+  "老板": {
+   "pinyin": "lao3 ban3",
+   "fr": "patron",
+   "hsk": 5
+  },
+  "四": {
+   "pinyin": "si4",
+   "fr": "quatre",
    "hsk": 1
   },
-  "多少": {
-   "pinyin": "duo1 shao3",
-   "fr": "combien",
-   "hsk": 1
-  },
-  "了": {
-   "pinyin": "le5",
-   "fr": "marque du passé",
-   "hsk": 1
-  },
-  "能": {
-   "pinyin": "Neng2",
-   "fr": "nom de famille Neng",
-   "hsk": 1
-  },
-  "手里": {
-   "pinyin": "shou3 li3",
-   "fr": "dans la main",
+  "到了": {
+   "pinyin": "dao4 liao3",
+   "fr": "enfin",
    "hsk": 0
+  },
+  "上楼": {
+   "pinyin": "shang4 lou2",
+   "fr": "monter à l'étage",
+   "hsk": 0
+  },
+  "坐下": {
+   "pinyin": "zuo4 xia5",
+   "fr": "s'asseoir",
+   "hsk": 0
+  },
+  "您": {
+   "pinyin": "nin2",
+   "fr": "vous (poli)",
+   "hsk": 1
+  },
+  "名字": {
+   "pinyin": "ming2 zi5",
+   "fr": "nom",
+   "hsk": 1
+  },
+  "帮": {
+   "pinyin": "bang1",
+   "fr": "aider (variante)",
+   "hsk": 2
+  },
+  "紧张": {
+   "pinyin": "jin3 zhang1",
+   "fr": "nerveux",
+   "hsk": 4
+  },
+  "门口": {
+   "pinyin": "men2 kou3",
+   "fr": "entrée",
+   "hsk": 2
+  },
+  "得很": {
+   "pinyin": "de5 hen3",
+   "fr": "très",
+   "hsk": 0
+  },
+  "看见": {
+   "pinyin": "kan4 jian4",
+   "fr": "apercevoir",
+   "hsk": 1
+  },
+  "对": {
+   "pinyin": "dui4",
+   "fr": "correct; juste",
+   "hsk": 1
+  },
+  "不理": {
+   "pinyin": "bu4 li3",
+   "fr": "ignorer",
+   "hsk": 0
+  },
+  "只好": {
+   "pinyin": "zhi3 hao3",
+   "fr": "être forcé de",
+   "hsk": 4
+  },
+  "咖啡": {
+   "pinyin": "ka1 fei1",
+   "fr": "café",
+   "hsk": 2
+  },
+  "电话": {
+   "pinyin": "dian4 hua4",
+   "fr": "téléphone",
+   "hsk": 1
+  },
+  "来": {
+   "pinyin": "lai2",
+   "fr": "venir",
+   "hsk": 1
+  },
+  "里": {
+   "pinyin": "li3",
+   "fr": "intérieur",
+   "hsk": 1
+  },
+  "可能": {
+   "pinyin": "ke3 neng2",
+   "fr": "peut-être",
+   "hsk": 2
+  },
+  "王": {
+   "pinyin": "Wang2",
+   "fr": "Wang (nom de famille)",
+   "hsk": 0
+  },
+  "有鬼": {
+   "pinyin": "you3 gui3",
+   "fr": "louche",
+   "hsk": 0
+  },
+  "终于": {
+   "pinyin": "zhong1 yu2",
+   "fr": "enfin",
+   "hsk": 3
+  },
+  "什么时候": {
+   "pinyin": "shen2 me5 shi2 hou5",
+   "fr": "quand",
+   "hsk": 0
+  },
+  "晚上": {
+   "pinyin": "wan3 shang5",
+   "fr": "le soir",
+   "hsk": 1
+  },
+  "生病": {
+   "pinyin": "sheng1 bing4",
+   "fr": "tomber malade",
+   "hsk": 1
+  },
+  "心里": {
+   "pinyin": "xin1 li5",
+   "fr": "dans le cœur",
+   "hsk": 3
+  },
+  "全": {
+   "pinyin": "Quan2",
+   "fr": "Quan (nom)",
+   "hsk": 4
+  },
+  "其实": {
+   "pinyin": "qi2 shi2",
+   "fr": "en fait",
+   "hsk": 3
+  },
+  "一个人": {
+   "pinyin": "yi1 ge4 ren2",
+   "fr": "tout seul",
+   "hsk": 0
+  },
+  "奇怪": {
+   "pinyin": "qi2 guai4",
+   "fr": "étrange",
+   "hsk": 3
+  },
+  "过生日": {
+   "pinyin": "guo4 sheng1 ri4",
+   "fr": "fêter un anniversaire",
+   "hsk": 0
+  },
+  "回答": {
+   "pinyin": "hui2 da2",
+   "fr": "répondre",
+   "hsk": 3
+  },
+  "会": {
+   "pinyin": "hui4",
+   "fr": "savoir",
+   "hsk": 1
+  },
+  "连": {
+   "pinyin": "Lian2",
+   "fr": "même",
+   "hsk": 4
+  },
+  "让": {
+   "pinyin": "rang4",
+   "fr": "laisser; faire",
+   "hsk": 2
+  },
+  "自己": {
+   "pinyin": "zi4 ji3",
+   "fr": "soi-même",
+   "hsk": 2
+  },
+  "店": {
+   "pinyin": "dian4",
+   "fr": "auberge",
+   "hsk": 1
+  },
+  "和": {
+   "pinyin": "he2",
+   "fr": "et",
+   "hsk": 1
+  },
+  "这": {
+   "pinyin": "zhe4",
+   "fr": "ceci",
+   "hsk": 1
+  },
+  "累": {
+   "pinyin": "lei2",
+   "fr": "fatigué",
+   "hsk": 2
+  },
+  "还是": {
+   "pinyin": "hai2 shi5",
+   "fr": "toujours",
+   "hsk": 2
+  },
+  "老婆": {
+   "pinyin": "lao3 po2",
+   "fr": "épouse",
+   "hsk": 5
+  },
+  "一眼": {
+   "pinyin": "yi1 yan3",
+   "fr": "coup d'œil",
+   "hsk": 0
+  },
+  "块": {
+   "pinyin": "kuai4",
+   "fr": "morceau",
+   "hsk": 1
+  },
+  "先": {
+   "pinyin": "xian1",
+   "fr": "d'abord",
+   "hsk": 3
+  },
+  "长": {
+   "pinyin": "chang2",
+   "fr": "long",
+   "hsk": 2
+  },
+  "要": {
+   "pinyin": "yao1",
+   "fr": "vouloir; exiger",
+   "hsk": 1
+  },
+  "接着": {
+   "pinyin": "jie1 zhe5",
+   "fr": "attraper; retenir",
+   "hsk": 4
+  },
+  "拿": {
+   "pinyin": "na2",
+   "fr": "prendre (variante)",
+   "hsk": 2
+  },
+  "楼上": {
+   "pinyin": "lou2 shang4",
+   "fr": "à l'étage",
+   "hsk": 0
+  },
+  "出来": {
+   "pinyin": "chu1 lai2",
+   "fr": "sortir",
+   "hsk": 2
+  },
+  "写": {
+   "pinyin": "xie3",
+   "fr": "écrire",
+   "hsk": 1
+  },
+  "非常": {
+   "pinyin": "fei1 chang2",
+   "fr": "très",
+   "hsk": 1
+  },
+  "打电话": {
+   "pinyin": "da3 dian4 hua4",
+   "fr": "téléphoner",
+   "hsk": 1
+  },
+  "再": {
+   "pinyin": "zai4",
+   "fr": "de nouveau",
+   "hsk": 1
+  },
+  "新": {
+   "pinyin": "Xin1",
+   "fr": "nouveau",
+   "hsk": 1
+  },
+  "因为": {
+   "pinyin": "yin1 wei4",
+   "fr": "parce que",
+   "hsk": 2
+  },
+  "担心": {
+   "pinyin": "dan1 xin1",
+   "fr": "s'inquiéter",
+   "hsk": 3
+  },
+  "麻婆豆腐": {
+   "pinyin": "ma2 po2 dou4 fu3",
+   "fr": "mapo tofu",
+   "hsk": 0
+  },
+  "下": {
+   "pinyin": "xia4",
+   "fr": "en bas",
+   "hsk": 1
+  },
+  "早上": {
+   "pinyin": "zao3 shang5",
+   "fr": "tôt le matin",
+   "hsk": 1
+  },
+  "响": {
+   "pinyin": "xiang3",
+   "fr": "écho",
+   "hsk": 4
   }
  }
 }
