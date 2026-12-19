@@ -8,7 +8,8 @@
   var CLE = 'hanzi-lecture-v1';          // progression
   var CLE_TEXTES = 'hanzi-lecture-textes'; // textes importés par l'utilisateur
   var DONNEES = null;          // { textes: [...], mots: {...} }
-  var DICO = null;             // { mot: "pinyin|hsk" } — pour découper un texte inconnu
+  var DICO = null;             // { mot: "pinyin|hsk" } — pinyin et niveau
+  var GLOSSAIRE = null;        // { mot: "sens français" } — pour tous les mots
   var IMPORTS = [];            // textes ajoutés par l'utilisateur
   var texteCourant = null;
   var etat = { dernier: null, positions: {}, pinyin: true, fr: false };
@@ -131,13 +132,15 @@
      (il a le français), le dictionnaire ensuite (pinyin et niveau seulement). */
   function infoMot(m) {
     var d = (DONNEES && DONNEES.mots) ? DONNEES.mots[m] : null;
-    if (d) { return d; }
+    if (d && d.fr) { return d; }
     var c = DICO ? DICO[m] : null;
+    var fr = (GLOSSAIRE && GLOSSAIRE[m]) || (d && d.fr) || '';
     if (c) {
       var p = c.split('|');
-      return { pinyin: p[0], fr: '', hsk: parseInt(p[1], 10) || 0 };
+      return { pinyin: p[0], fr: fr, hsk: parseInt(p[1], 10) || 0 };
     }
-    return {};
+    if (d) { return d; }
+    return fr ? { pinyin: '', fr: fr, hsk: 0 } : {};
   }
 
   /* ---------------- écran 1 : la liste des textes ---------------- */
@@ -396,10 +399,13 @@
   Promise.all([
     fetch('data/texts.json', { cache: 'no-store' }).then(function (r) { return r.json(); }),
     fetch('data/dico.json', { cache: 'no-store' }).then(function (r) { return r.json(); })
+      .catch(function () { return {}; }),
+    fetch('data/glossaire.json', { cache: 'no-store' }).then(function (r) { return r.json(); })
       .catch(function () { return {}; })
   ]).then(function (res) {
     var d = res[0];
     DICO = res[1] || {};
+    GLOSSAIRE = res[2] || {};
     DONNEES = { textes: [], mots: {} };
     DONNEES.textes = d.textes.map(function (t, i) {
       t.id = t.id || ('texte-' + (i + 1));
