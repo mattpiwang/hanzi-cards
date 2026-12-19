@@ -8,7 +8,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=7">
 </head>
 <body>
 
@@ -19,6 +19,22 @@
     <p class="sous-titre">Lire, mot par mot</p>
   </header>
   <nav id="textes" class="textes"></nav>
+  <button id="ouvrir-ajout" class="outil" type="button">＋ Ajouter un texte</button>
+  <section id="ajout" class="ajout" hidden>
+    <h2>Ajouter un texte</h2>
+    <label>Titre (facultatif)
+      <input id="ajout-titre" type="text" placeholder="Mon texte">
+    </label>
+    <textarea id="ajout-texte" rows="7" placeholder="Colle ici du chinois…"></textarea>
+    <div class="ajout-actions">
+      <button id="ajout-valider" class="outil" type="button">Lire ce texte</button>
+      <label class="outil fichier">Charger un fichier .txt
+        <input id="ajout-fichier" type="file" accept=".txt,text/plain">
+      </label>
+      <button id="ajout-annuler" class="outil" type="button">Annuler</button>
+    </div>
+    <p class="aide" id="ajout-note">Les mots déjà connus ont leur sens français ; les autres, leur pinyin et leur niveau HSK. La traduction des phrases n'est pas disponible pour un texte importé.</p>
+  </section>
   <p class="aide">Un appui sur un mot l'explique.</p>
 </main>
 
@@ -50,7 +66,7 @@
   <p id="bulle-niveau" class="bulle-niveau"></p>
 </div>
 
-<script src="assets/app.js?v=4"></script>
+<script src="assets/app.js?v=7"></script>
 <script>
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {

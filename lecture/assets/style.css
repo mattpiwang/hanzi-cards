@@ -168,3 +168,41 @@ body { padding-bottom: env(safe-area-inset-bottom, 0px); }
 .bulle-niveau { margin: .15rem 0 0; color: var(--dim); font-size: .74rem; }
 
 .progression { margin-top: 1.5rem; color: var(--dim); font-size: .76rem; text-align: center; }
+
+/* ------------------------------- l'ajout ------------------------------- */
+#ouvrir-ajout { margin: .2rem 0 .2rem; }
+.ajout {
+  margin: .5rem 0 1rem;
+  padding: .9rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+}
+.ajout[hidden] { display: none; }
+.ajout h2 { margin: 0 0 .6rem; font-size: 1rem; font-weight: 500; color: var(--accent); }
+.ajout label { display: block; font-size: .78rem; color: var(--dim); margin-bottom: .6rem; }
+.ajout input[type="text"] {
+  display: block; width: 100%; margin-top: .25rem; padding: .5rem .6rem;
+  border: 1px solid var(--line); border-radius: 9px; background: var(--nuit);
+  color: var(--txt); font: inherit;
+}
+.ajout textarea {
+  display: block; width: 100%; margin-bottom: .6rem; padding: .6rem;
+  border: 1px solid var(--line); border-radius: 9px; background: var(--nuit);
+  color: var(--txt); font: 16px/1.7 var(--cjk); resize: vertical;
+}
+.ajout-actions { display: flex; gap: .4rem; flex-wrap: wrap; }
+.ajout .outil.fichier { margin: 0; padding: .38rem .75rem; border-radius: 999px; cursor: pointer; }
+.ajout .outil.fichier input { display: none; }
+.ajout .aide { margin-top: .7rem; text-align: left; }
+
+/* le bouton de suppression d'un texte importé */
+.carte-texte { position: relative; }
+.suppr {
+  position: absolute; top: .35rem; right: .45rem;
+  width: 1.6rem; height: 1.6rem; padding: 0;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: var(--panel-2); color: var(--dim); font-size: 1rem; line-height: 1;
+  cursor: pointer;
+}
+.suppr:hover { color: var(--txt); border-color: var(--accent); }
